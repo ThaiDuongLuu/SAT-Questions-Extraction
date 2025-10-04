@@ -1,0 +1,2311 @@
+{
+"id": "0001V101",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Words in Context",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "It is by no means __________ to recognize the influence of Dutch painter Hieronymus Bosh on Ali Banisadr’s paintings; indeed, Banisadr himself cites Bosh as an inspiration. However, some scholars have suggested that the ancient Mesopotamian poem Epic of Gilgamesh may have had a far greater impact on Banisadr’s work.",
+"question": "Which choice completes the text with the most logical and precise word or phrase?",
+"choices": [
+"substantial",
+"satisfying",
+"unimportant",
+"appropriate"
+],
+"correct_answer": [
+"C"
+],
+"explanation": "The phrase "by no means" negates the following word, so the sentence claims that it is not the case that recognizing Bosh’s influence is "unimportant"—i.e., it is important. This is logically reinforced by the clause "indeed, Banisadr himself cites Bosh as an inspiration." The second sentence merely adds that some scholars think another source may have had an even greater impact; it does not undermine the importance of acknowledging Bosh’s influence. Therefore, "unimportant" best completes the sentence. The other choices do not fit the logic of negation or the meaning intended by the evidence presented."
+},
+"image_url": null
+}
+{
+"id": "0001V102",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Words in Context",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Nuts have long been recognized as ______ sources of protein for active people, such as hikers and distance athletes, and a recent study revealed that walnuts, rich in omega-3 vitamins, may offer a further advantage: people who consume walnuts regularly are at significantly less risk of suffering from heart disease.",
+"question": "Which choice completes the text with the most logical and precise word or phrase?",
+"choices": [
+"complex",
+"beneficial",
+"dangerous",
+"undervalued"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The sentence presents nuts positively ("recognized as ... sources of protein" for active people) and adds evidence that walnuts reduce heart-disease risk. The only adjective that fits this positive, health-related context is "beneficial." "Complex," "dangerous," and "undervalued" are inconsistent with the supportive evidence provided."
+},
+"image_url": null
+}
+{
+"id": "0001V103",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Words in Context",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The following text adapted from Anton Chekhov’s 1904 play The Cherry Orchard (translated by Julius West in 1916).\nTROFIMOV: Believe me, Anya, believe me! I’m not thirty yet, I’m young, I’m still a student, but I have undergone a great deal! I’m as hungry as the winter, I’m ill, I’m shaken...and where haven’t I been—fate has tossed me everywhere!",
+"question": "As used in the text, what does the word “undergone” most nearly mean?",
+"choices": [
+"Neglected",
+"Endured",
+"Conveyed",
+"Enjoyed"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "In context, the speaker describes hardship: being hungry, ill, shaken, and tossed about by fate. Saying he has “undergone a great deal” therefore means he has endured many difficulties. The other options do not match the hardships described."
+},
+"image_url": null
+}
+{
+"id": "0001V104",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Words in Context",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Planned obsolescence, a practice whereby products are designed to have a limited period of usefulness, has been a cornerstone of manufacturing strategy for the past 80 years. This approach increases sales, but it also stands in ______ contrast to a time when goods were produced to be durable. Planned obsolescence wastes materials as well as energy in making and shipping new products.",
+"question": "Which choice completes the text with the most logical and precise word or phrase?",
+"choices": [
+"austere",
+"egregious",
+"unmitigated",
+"stark"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "The idiomatic and precise phrase is “in stark contrast,” which highlights a clear, sharp difference between planned obsolescence and the earlier era of durable goods. “Austere,” “egregious,” and “unmitigated” do not form conventional or logical collocations with “contrast” in this context."
+},
+"image_url": null
+}
+{
+"id": "0001V105",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Text Structure and Purpose",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "For many years, proteins were believed to be the key storage unit of genetic information inside of bacteria. Furthermore, it had been posited that the genetic information inside the proteins of a deceased bacterium could not be passed on to living specimens. In 1944, Oswald Avery, Colin MacLeod, and Maclyn McCarty demonstrated that DNA, not protein, stored genetic data within bacteria. The team introduced deceased samples of Streptococcus pneumoniae into samples of living, benign pneumococci bacteria. The living pneumococci bacteria incorporated the DNA from the S. pneumoniae samples into their own DNA and became virulent, or potentially hostile to host organisms.",
+"question": "Which choice best describes the function of the second sentence in the overall structure of the text?",
+"choices": [
+"It postulates background knowledge that explains why the S. pneumoniae DNA was incorporated into the living bacteria.",
+"It outlines the hypothesis that Avery, MacLeod, and McCarty verified using two species of bacteria.",
+"It elaborates upon a hypothesis that was contradicted by the results of the Avery-MacLeod-McCarty experiment.",
+"It states an alternate justification for the results of the Avery-MacLeod-McCarty experiment."
+],
+"correct_answer": [
+"C"
+],
+"explanation": "The second sentence presents a specific claim aligned with the prior belief that proteins carried genetic information and that protein-based information from a dead bacterium could not be transmitted to living bacteria. The subsequent description of the Avery–MacLeod–McCarty experiment shows that DNA—not protein—stores genetic information and that DNA from dead S. pneumoniae transformed living bacteria, directly contradicting that claim. Thus, the second sentence elaborates on a hypothesis later refuted by the experiment, matching choice C."
+},
+"image_url": null
+}
+{
+"id": "0001V106",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Text Structure and Purpose",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "This passage is adapted from Joshua Foer, Moonwalking with Einstein: The Art and Science of Remembering Everything. ©2011 by Joshua Foer.\nSurprisingly, when the mental athletes were learning new information, they were engaging several regions of the brain known to be involved in two specific tasks: visual memory and spatial navigation, including the same right posterior hippocampal region that the London cabbies had enlarged with all their daily way-finding. At first glance, this wouldn’t seem to make any sense. Why would mental athletes be conjuring images in their mind’s eye when they were trying to learn three-digit numbers? Why should they be navigating like London cabbies when they’re supposed to be remembering the shapes of snowflakes? Maguire and her team asked the mental athletes to describe exactly what was going through their minds as they memorized. The mental athletes said they were consciously converting the information they were being asked to memorize into images, and distributing those images along familiar spatial journeys. They weren’t doing this automatically, or because it was an inborn talent they’d nurtured since childhood. Rather, the unexpected patterns of neural activity that Maguire’s fMRIs turned up were the result of training and practice.",
+"question": "Which choice best describes the function of the underlined sentence?",
+"choices": [
+"raise doubts about the reliability of the conclusions reached by Maguire",
+"emphasize and elaborate on an initially puzzling result of Maguire’s study of mental athletes",
+"imply that Maguire’s findings undermine earlier studies of the same phenomenon",
+"introduce and explain a connection between Maguire’s two studies and her earlier work"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The underlined sentence presents a rhetorical question that highlights why the brain activity observed in mental athletes seemed puzzling at first (visual imagery and spatial navigation while learning numbers). The subsequent sentences explain the strategy the athletes used (converting information into images and placing them along spatial journeys), thereby elaborating on and resolving that initial puzzle. Thus it serves to emphasize and set up an initially puzzling result that the passage then explains."
+},
+"image_url": null
+}
+{
+"id": "0001V107",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Text Structure and Purpose",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "This text is from Lydia Minatoya, The Strangeness of Beauty. ©1999 by Lydia Minatoya. The setting is Japan in 1920. Chie and her daughter Naomi are members of the House of Fuji, a noble family.\nAkira came directly, breaking all tradition. Was that it? Had he followed the form—had he asked his mother to speak to his father to approach a go-between—would Chie have been more receptive?",
+"question": "Which choice best states the main purpose of the paragraph?",
+"choices": [
+"describe a culture",
+"criticize a tradition",
+"question a suggestion",
+"analyze a reaction"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "The narrator reflects on how Chie responded to Akira’s unconventional approach and wonders whether a traditional method would have changed her response. The focus is on interpreting and evaluating Chie’s reaction, so the paragraph’s purpose is to analyze a reaction."
+},
+"image_url": null
+}
+{
+"id": "0001V108",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Text Structure and Purpose",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "This text is adapted from Geoffrey Giller, “Long a Mystery, How 500-Meter-High Undersea Waves Form Is Revealed.” ©2014 by Scientific American.\nSome of the largest ocean waves in the world are nearly impossible to see. Unlike other large waves, these rollers, called internal waves, do not ride the ocean surface. Instead, they move underwater, undetectable without the use of satellite imagery or sophisticated monitoring equipment. Despite their hidden nature, internal waves are fundamental parts of ocean water dynamics, transferring heat to the ocean depths and bringing up cold water from below. And they can reach staggering heights—some as tall as skyscrapers.",
+"question": "Which choice best states the main purpose of the text?",
+"choices": [
+"explain how a scientific device is used.",
+"note a common misconception about an event.",
+"describe a natural phenomenon and address its importance.",
+"present a recent study and summarize its findings."
+],
+"correct_answer": [
+"C"
+],
+"explanation": "The paragraph explains what internal waves are, how they behave (underwater, not at the surface), how they are detected, and why they matter (they affect ocean dynamics and can be enormous). This is best captured by “describe a natural phenomenon and address its importance.” The text does not focus on operating a device (A), debunking a misconception about an event (B), or summarizing a specific recent study (D)."
+},
+"image_url": null
+}
+{
+"id": "0001V109",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Central Ideas and Details",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "This passage is adapted from Taras Grescoe, Straphanger: Saving Our Cities and Ourselves from the Automobile. ©2012 by Taras Grescoe.\nIt doesn’t have to be like this. Done right, public transport can be faster, more comfortable, and cheaper than the private automobile. In Shanghai, German-made magnetic levitation trains skim over elevated tracks at 266 miles an hour, whisking people to the airport at a third of the speed of sound. In provincial French towns, electric-powered streetcars run silently on rubber tires, sliding through narrow streets along a single guide rail set into cobblestones. From Spain to Sweden, Wi-Fi equipped high-speed trains seamlessly connect with highly ramified metro networks, allowing commuters to work on laptops as they prepare for same-day meetings in once distant capital cities. In Latin America, China, and India, working people board fast-loading buses that move like subway trains along dedicated busways, leaving the sedans and SUVs of the rich mired in dawn-to-dusk traffic jams. And some cities have transformed their streets into cycle-path freeways, making giant strides in public health and safety and the sheer livability of their neighborhoods - in the process turning the workaday bicycle into a viable form of mass transit.",
+"question": "Which choice best states the main idea of the text?",
+"choices": [
+"European countries excel at public transportation.",
+"Some public transportation systems are superior to travel by private automobile.",
+"Americans should mimic foreign public transportation systems when possible.",
+"much international public transportation is engineered for passengers to work while on board."
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The author argues that well-designed public transport can be faster, more comfortable, and cheaper than private cars, then provides global examples (maglevs, streetcars, high-speed trains, busways, cycle paths) that illustrate this superiority. Thus the main idea is best captured by choice B."
+},
+"image_url": null
+}
+{
+"id": "0001V110",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Text Structure and Purpose",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The following text is from Henry Wadsworth Longfellow’s 1842 poem “Mezzo Cammin.”\nHalf of my life is gone, and I have let\nThe years slip from me and have not fulfilled\nThe aspiration of my youth, to build\nSome tower of song with lofty parapet.\nNot indolence, nor pleasure, nor the fret\nOf restless passions that would not be stilled,\nBut sorrow, and a care that almost killed,\nKept me from what I may accomplish yet;\nThough, half-way up the hill, I see the Past\nLying beneath me with its sounds and sights,—\nA city in the twilight dim and vast,\nWith smoking roofs, soft bells, and gleaming lights,—\nAnd hear above me on the autumnal blast\nThe cataract of Death far thundering from the heights.",
+"question": "Which choice best describes the overall structure of the text?",
+"choices": [
+"The speaker reflects on his life with regret, then cautiously considers what awaits him in the future.",
+"The speaker laments his lack of accomplishments, then pledges to attain his goals before he dies.",
+"The speaker defends his shortcomings, then plots to turn back his greatest detractors.",
+"The speaker details how his passions undermined his plans, then admits he cannot stop his further descent into failure."
+],
+"correct_answer": [
+"A"
+],
+"explanation": "The octave reflects with regret on wasted years and unrealized youthful aspirations (e.g., “have not fulfilled / The aspiration of my youth”). The sestet shifts perspective: from the Past “beneath” to the ominous future above—the “cataract of Death … thundering from the heights.” This progression fits a movement from regretful reflection to a cautious contemplation of what lies ahead, matching choice A."
+},
+"image_url": null
+}
+{
+"id": "0001V111",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Command of Evidence",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Textile recycling is in its infancy, but it has the potential to make a big impact. The average American discards 70 pounds of clothing each year, only 15% of which is recycled. Of the most commonly recycled materials, only ______ rate than is clothing. Not only can cities save on trash pick-up and disposal costs by encouraging their residents to recycle unwanted textiles, but reusing clothing can also save resources by reducing the amount of new clothing that needs to be manufactured. For example, producing enough virgin cotton for one pair of jeans requires 1,800 gallons of water; buying a pair of jeans second-hand saves that water.",
+"question": "Which choice most effectively uses data from the graph to complete the text?",
+"choices": [
+"rubber and leather are recycled at a higher",
+"plastic and wood are recycled at a lower",
+"yard trimmings are recycled at a higher",
+"glass is recycled at a higher"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "From the bar graph "Estimated Recycling Rates in the United States," clothing is recycled at about 15%. All of the listed materials except plastic and wood show higher recycling rates than clothing. Plastic and wood are the only categories with lower rates, so the sentence should read: "only plastic and wood are recycled at a lower rate than is clothing.""
+},
+"image_url": exist
+}
+{
+"id": "0001V112",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Command of Evidence",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "It has long been known that the sea otters living along the West Coast of North America help keep kelp forests in their habitat healthy and vital. They do this by feeding on sea urchins and other herbivorous invertebrates that graze voraciously on kelp. With sea otters to keep the population of sea urchins in check, kelp forests can flourish. In fact, ____",
+"question": "Which choice most effectively uses data from the graph to complete the text?",
+"choices": [
+"two years or less of sea otters can completely eliminate sea urchins in a coastal area.",
+"even two years or less of sea otter presence can reduce the sea urchin threat in a coastal area.",
+"kelp density increases proportionally as sea urchin density increases in a coastal area.",
+"even after sea otters were present for ten years or more, kelp intensity was still lower than sea urchin density."
+],
+"correct_answer": [
+"B"
+],
+"explanation": "From the graph "Effects of Sea Otter Presence on Kelp and Sea Urchin Density in Coastal Areas," sea urchin density is highest where no otters are present, lower where otters have been present for two years or less, and lowest where otters have been present for ten years or more; kelp shows the opposite pattern, peaking after long otter presence. Thus, even short-term otter presence reduces the sea urchin threat, supporting choice B, while A overstates elimination, C reverses the relationship, and D contradicts the data."
+},
+"image_url": exist
+}
+{
+"id": "0001V113",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Inferences",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The concept of virtual water is the idea that water is embedded in non-liquid commodities that are traded, such as wheat. If a country imports a certain amount of wheat, it is also saving itself the water required to grow the equivalent amount of wheat. If a country exports wheat, it is also exporting the virtual water associated with growing the wheat. Because virtual water by definition is not a tangible resource, it can be relatively easy for a country to fail to account for the impact of its imports and exports on its water supply. Therefore, this suggests that ___",
+"question": "Which choice most logically completes the text?",
+"choices": [
+"countries should export commodities only if they have a surplus of real water available for use.",
+"countries may accidentally exacerbate a water scarcity if they do not account for virtual water in their trades with other countries.",
+"virtual water can be traded the same way as all other goods and services.",
+"countries with a water shortage should partner with countries with a water surplus in order to augment their supplies."
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The paragraph explains that virtual water—the water embedded in traded goods—can be overlooked because it is not tangible. If countries fail to account for this hidden water flow when importing and exporting, their water supply can be affected. The most logical inference is that neglecting virtual water in trade decisions can accidentally worsen water scarcity, which matches choice B. Choices A and D prescribe policies not implied by the passage, and C merely restates that virtual water is a trade concept without addressing the risk the passage highlights."
+},
+"image_url": null
+}
+{
+"id": "0001V114",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Text Structure and Purpose",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "In her 2021 article “Throwaway History: Towards a Historiography of Ephemera,” scholar Anne Garner discusses John Johnson (1882–1956), a devoted collector of items intended to be discarded, including bus tickets and campaign pamphlets. Johnson recognized that scholarly institutions considered his expansive collection of ephemera to be worthless—indeed, it wasn’t until 1968, after Johnson’s death, that Oxford University’s Bodleian Library acquired the collection, having grasped the items’ potential value to historians and other researchers. Hence, the example of Johnson serves to ____",
+"question": "Which choice most logically completes the text?",
+"choices": [
+"represent the challenge of incorporating examples of ephemera into the collections of libraries and other scholarly institutions.",
+"illustrate both the relatively low scholarly regard in which ephemera was once held and the later recognition of ephemera’s possible utility.",
+"lend support to arguments by historians and other researchers who continue to assert that ephemera holds no value for scholars.",
+"demonstrate the difficulties faced by contemporary historians in conducting research at the Bodleian Library without access to ephemera."
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The passage explains that Johnson’s ephemera were initially regarded as “worthless,” but later the Bodleian Library acquired them after recognizing their research value. Therefore his example shows the shift from earlier low regard to later acknowledgment of ephemera’s usefulness, which best matches choice B. Choices A, C, and D introduce claims not supported by the text."
+},
+"image_url": null
+}
+{
+"id": "0001V115",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Command of Evidence",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The Anastenaria is a Greek and Bulgarian ritual that combines fire-walking with enthusiastic dance techniques, and according to the theory endorsed by many prominent scholars, its development can be traced to several key events. First, during the Middle Ages, a church in Saint Augustine caught fire in Kosti, a Bulgarian village. People living in the village helped combat the flames and rescue those trapped inside the church. These acts helped inspire the early versions of the ritual. Second, during the Balkan Wars of 1911 and 1912, refugees from Greece and Bulgaria fled their war-torn lands, bringing the ritual with them to their new villages. For these refugees and their descendants, the ritual took on an even greater significance as a means of hopefully improving their fortunes.",
+"question": "Which finding, if true, would most directly support the scholars’ theory?",
+"choices": [
+"Bulgarian sculptures dating back to the Middle Ages memorialize the Saint Augustine rescue through a depiction of the Anastenaria.",
+"Written records that mention the Anastenaria prior to the twentieth century exist only outside of Greece and Bulgaria.",
+"Interviews with the descendants of Balkan War refugees reveal that the village to which their family arrived already performed the Anastenaria.",
+"Archaeological evidence reveals that Saint Augustine’s Church was most likely empty at the time of the fire."
+],
+"correct_answer": [
+"A"
+],
+"explanation": "The theory traces the ritual’s development to (1) a Middle Ages church fire in Kosti that inspired early versions and (2) its spread via refugees during the Balkan Wars. Evidence of Middle Ages–era sculptures depicting the rescue *through the Anastenaria* directly links the ritual to the cited formative event, most strongly supporting the theory. Choices B and C contradict the origin/spread described, and D undermines the formative event."
+},
+"image_url": null
+}
+{
+"id": "0001V116",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Boundaries",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "About 70,000 meteorites have been found on Earth. Although most meteorites are fragments of ______ hundred have been identified as being from the Moon or Mars.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"asteroids: several",
+"asteroids; several",
+"asteroids, several",
+"asteroids. Several"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The blank must create correct sentence boundaries between two independent clauses: "Although most meteorites are fragments of asteroids" and "several hundred have been identified..." A semicolon properly links related independent clauses, and the word following a semicolon is lowercased unless a proper noun. Thus, "asteroids; several" is correct. A colon (A) is not appropriate because what follows is not a list or explanation directly tied to the first clause; a comma (C) creates a comma splice; a period with capitalized "Several" (D) incorrectly separates the dependent opener "Although..." from its main clause."
+},
+"image_url": null
+}
+{
+"id": "0001V117",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Boundaries",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Although she had always been an avid reader, Sarah struggled to finish the book she had started last week. Since she found the characters to be unrelatable and the plot to be confusing, ____ she moved on to a new book, one that she hoped would be more engaging and enjoyable.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"she decided to give up on it instead",
+"she decided to give up on it. Instead,",
+"she decided to give up on it, instead",
+"she decided to give up on it"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "After the dependent clause beginning with “Since,” the sentence should proceed with a main clause and then properly separate the next independent clause. Inserting “she decided to give up on it. Instead,” yields: “…, she decided to give up on it. Instead, she moved on to a new book…,” which correctly uses a period to separate two independent clauses and employs the transitional adverb “Instead” with a following comma. Choices A, C, and D create run-ons or comma-splice errors."
+},
+"image_url": null
+}
+{
+"id": "0001V118",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Form, Structure, and Sense",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The article, published by Forbes magazine, explained that coworking spaces are designated locations that, for a fee, individuals can use to conduct their work. The spaces are usually stocked with standard office ______ photocopiers, printers, and fax machines. In addition to equipment, the spaces often include small meeting areas and larger rooms for hosting presentations.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"equipment, such as",
+"equipment, such as:",
+"equipment such as:",
+"equipment, such as,"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "Use a comma before “such as” to introduce examples, and do not follow “such as” with a colon or comma. The correct construction is “equipment, such as photocopiers, printers, and fax machines.” Choices B and C incorrectly use a colon; D incorrectly adds a comma after “such as.”"
+},
+"image_url": null
+}
+{
+"id": "0001V119",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Form, Structure, and Sense",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "After the printing press was introduced in 1440, handwritten manuscripts from Europe’s medieval period were often destroyed and the paper used for other purposes. In one instance, pages ____ a collection of Norse tales dating to 1270 were discovered lining a bishop’s miter (hat).",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"from—",
+"from,",
+"from:",
+"from"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "The sentence requires the prepositional phrase “pages **from** a collection of Norse tales….” No punctuation is needed between the preposition and its object. A dash, comma, or colon after “from” would be ungrammatical and interrupt the phrase."
+},
+"image_url": null
+}
+{
+"id": "0001V120",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Form, Structure, and Sense",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The annual American Association for the Advancement of Science (AAAS) symposium ___ together a community of renowned scientists, educators, policymakers, and journalists to engage in vibrant discussions on the forefront of science. Each year, professionals flock to a designated city within the US to participate in over a hundred different lectures and presentations.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"bring",
+"brings",
+"have brought",
+"are bringing"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The subject is the singular noun "symposium," so the verb must be the third-person singular present form: "brings." The other options either use a plural present form ("bring"), a present perfect that does not match the ongoing, general statement ("have brought"), or a present progressive that is not appropriate for a habitual action ("are bringing")."
+},
+"image_url": null
+}
+{
+"id": "0001V121",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Form, Structure, and Sense",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "These days, many ________ in philosophy have no intention of becoming philosophers; instead they plan to apply those skills to other disciplines.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"student’s majoring in",
+"students majoring",
+"students major",
+"student’s majors"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The plural noun phrase must be "many students majoring in philosophy" (plural subject + present participle modifier). Options A and D incorrectly use the singular possessive "student’s," and C produces the ungrammatical phrase "many students major" before the preposition "in." Therefore, "students majoring" is correct."
+},
+"image_url": null
+}
+{
+"id": "0001V122",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Form, Structure, and Sense",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "In Greenland, Inughuit Inuits ____ birds called “little auks” every summer for centuries to supplement their diets in a land covered for much of the year by snow and ice.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"are harvesting",
+"have harvested",
+"willl harvest",
+"harvest"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "The sentence describes a habitual, long-standing practice (“every summer for centuries”), which calls for the simple present tense: “harvest.” Progressive (A) implies an action currently in progress, present perfect (B) emphasizes completion up to now rather than a general habit, and future (C) does not match the context of an established tradition."
+},
+"image_url": null
+}
+{
+"id": "0001V123",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Form, Structure, and Sense",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "During the early stages of her career, Chien-Shiung Wu worked as a particle physicist. Shifting priorities, ___; after investigating nuclear energy, she applied her keen intellect to researching diabetes and sickle-cell disease with similarly intense dedication.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"later, biomedicine was what she specialized in",
+"biomedicine was her later specialty",
+"her later specialty was biomedicine",
+"she later specialized in biomedicine"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "The introductory phrase “Shifting priorities,” should be followed by a clear, active independent clause. “She later specialized in biomedicine” is concise, grammatical, and parallel to the clause that follows the semicolon. Choices A–C are wordy or awkward (“what she specialized in,” nominalized subjects) and reduce clarity."
+},
+"image_url": null
+}
+{
+"id": "0001V124",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Expression of Ideas",
+"skill": "Transitions",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Echolocation is a form of sonar in which an animal emits a sound and, using the resulting echo, can locate and identify various objects. Echolocation is highly developed in only a few species, such as bats, whales, and dolphins. ______ it is also present in a limited form among shrews and two species of cave-dwelling birds.",
+"question": "Which choice completes the text with the most logical transition?",
+"choices": [
+"Clearly,",
+"Consequently,",
+"Accordingly,",
+"However,"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "The second sentence emphasizes that echolocation is highly developed in only a few species, while the next sentence adds a contrasting qualification that it still exists in limited form in other animals. A contrastive transition is required; “However,” is the precise and logical choice. The other options (cause-and-effect or emphasis) do not match the relationship between the sentences."
+},
+"image_url": null
+}
+{
+"id": "0001V125",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Expression of Ideas",
+"skill": "Transitions",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Seafloor spreading occurs when volcanic activity forms new oceanic crust. Seafloor spreading as the cause of continental drift was proposed by American geologists Harold Hess and Robert Dietz in the 1960s. ____ the movement of the continents had been proposed by Alfred Wegner in 1912, but he did not specify the mechanics responsible for the movement.",
+"question": "Which choice completes the text with the most logical transition?",
+"choices": [
+"Previously,",
+"Meanwhile,",
+"Still,",
+"In other words,"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "The sentence contrasts the 1960s proposal identifying *seafloor spreading* as the mechanism with an earlier idea from 1912 that lacked a mechanism. A temporal transition indicating prior time is required; “Previously,” clearly signals that Wegner’s proposal came earlier. “Meanwhile” suggests simultaneity, “Still” indicates concession/contrast, and “In other words” introduces a restatement—none fit the timeline relationship."
+},
+"image_url": null
+}
+{
+"id": "0001V126",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Expression of Ideas",
+"skill": "Rhetorical Synthesis",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "While researching a topic, a student has taken the following notes:\n• Batik is an Indonesian art of creating patterns on cloth by applying wax that resists dye.\n• A canting is a type of tool with a spout to add wax to the cloth.\n• It allows the artist to hand-draw patterns of dots and lines.\n• A cap is a copper stamp that adds a pattern of wax to the cloth.\n• It allows the artist to easily replicate a pattern over a large section of cloth.\nThe student wants to emphasize an advantage of the cap for batik. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+"question": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+"choices": [
+"Batik artists can use a canting or a cap to create a pattern on cloth.",
+"Different tools are used in batik, an Indonesian art of creating patterns on cloth by applying wax.",
+"A cap allows a batik artist to stamp a pattern over a large section of cloth instead of drawing each pattern by hand.",
+"A batik artist uses a canting to hand-draw a pattern of dots and lines on a cloth."
+],
+"correct_answer": [
+"C"
+],
+"explanation": "The goal is to emphasize an advantage of the **cap**. The notes state that a cap is a copper stamp that adds wax patterns and that it **allows the artist to easily replicate a pattern over a large section of cloth**. Choice C directly synthesizes these points by contrasting stamping with hand-drawing, highlighting the cap’s efficiency over using a canting. Choices A and B are general and do not state an advantage; D focuses on the canting rather than the cap."
+},
+"image_url": null
+}
+{
+"id": "0001V127",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Expression of Ideas",
+"skill": "Rhetorical Synthesis",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "While researching a topic, a student has taken the following notes:\n• The neural circuits responsible for spatial navigation in mammals, reptiles, and birds have been studied extensively, but it was not known whether they existed in fish.\n• To test whether fish can navigate spatially, a team led by Adelaide Sibeaux created an experiment requiring a group of goldfish to estimate a distance to be traveled.\n• Nine goldfish were trained to swim 28 inches in a narrow tank and given a cue to turn around at the end.\n• When researchers removed the cue and moved the starting position, the fish continued to swim approximately the same length.\n• This suggests that spatial navigation circuits are present in fish.\nThe student wants to introduce the goals of the study. Which choice most effectively uses relevant information from the notes to achieve this goal?",
+"question": "Which choice most effectively uses relevant information from the notes to achieve this goal?",
+"choices": [
+"When researchers tested goldfish’s ability to estimate a distance, they discovered that the fish were able to complete the task with a high level of accuracy.",
+"The findings of Adelaide Sibeaux’s team suggest that fish have the same type of spatial navigation circuitry as other kinds of animals.",
+"It is now clear that goldfish can learn specific patterns of behavior in response to external cues.",
+"Researchers wanted to determine whether fish possess the same types of neural circuits for spatial navigation that mammals, reptiles, and birds have."
+],
+"correct_answer": [
+"D"
+],
+"explanation": "To introduce the *goals* of the study, the sentence must state what the researchers aimed to determine. The notes emphasize that spatial-navigation circuits were known in mammals, reptiles, and birds but not in fish, motivating the experiment. Choice D directly states this aim—whether fish possess the same types of neural circuits for spatial navigation—so it best introduces the study’s goals. Choices A–C summarize results or implications rather than the research objective."
+},
+"image_url": null
+}
+{
+"id": "0001V201",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Words in Context",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Paleontologists are using modern technology to gain a greater understanding of the distant past. With the aid of computed tomography (CT) scanning and 3-D printing, researchers are able to create accurate models of prehistoric fossils. These models have expanded researchers’ knowledge of ancient species and ______ to advance the field of paleontology in the years to come.",
+"question": "Which choice completes the text with the most logical and precise word or phrase?",
+"choices": [
+"swear",
+"subscribe",
+"vow",
+"promise"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "The idiomatic and logical phrasing is “promise to advance the field,” meaning the models indicate strong potential for future progress. “Swear” and “vow” are human speech acts and sound illogical with inanimate “models,” and “subscribe” does not fit the meaning."
+},
+"image_url": null
+}
+{
+"id": "0001V202",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Words in Context",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Court reporters for years have been the record keepers of the court, taking ________ notes during hearings, depositions, and other legal proceedings. Despite the increasing use of digital recording technologies, court reporters still play a vital role in courtrooms. Although machines can easily make digital audio recordings of court events, they lack the nuance of human court reporters in providing a precise record.",
+"question": "Which choice completes the text with the most logical and precise word or phrase?",
+"choices": [
+"scrupulous",
+"super-rigorous",
+"spot on",
+"intense"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "The context emphasizes precision and nuance in record-keeping. "Scrupulous" means extremely careful and thorough, a standard collocation with "notes" that matches the idea of a precise record. "Super-rigorous" is colloquial and awkward, "spot on" is an idiom that does not modify "notes" naturally, and "intense" describes degree of force or emotion rather than accuracy."
+},
+"image_url": null
+}
+{
+"id": "0001V203",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Words in Context",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "A short list of inventions ________ by NASA includes communications satellites, invisible braces, and cordless tools. All these inventions spawned new industries, and with those industries, jobs. NASA also sponsors the Small Business Innovation Research and Small Business Technology Transfer programs, which are specifically designed to support technological development in the private sector.",
+"question": "Which choice completes the text with the most logical and precise word or phrase?",
+"choices": [
+"elaborated",
+"evolved",
+"developed",
+"progressed"
+],
+"correct_answer": [
+"C"
+],
+"explanation": "The sentence lists inventions that NASA produced. The precise verb that collocates with "inventions" is "developed by NASA." "Elaborated" means expanded in detail, "evolved" and "progressed" describe gradual change, not the act of creating inventions."
+},
+"image_url": null
+}
+{
+"id": "0001V204",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Words in Context",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Richard M. Russell said 52 percent of the nation’s growth since the Second World War had __________ invention, He said, aside from supporting research, the government’s greatest role in ensuring continuing innovation is promoting a strong, modern patent office. “Unless we can protect original ideas, we will not have invention,” Mr. Russell said. Speculating on the state of innovation over the next century, several inventors agreed that the future lay in giving children the tools to think creatively and the motivation to invent.",
+"question": "Which choice completes the text with the most logical and precise word or phrase?",
+"choices": [
+"been at the expense of",
+"come through",
+"no bearing on",
+"reverence for"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The passage argues that U.S. economic growth has been driven by innovation and that protecting ideas (via a strong patent office) sustains this growth. The phrase “come through” precisely conveys that the nation’s growth has resulted from, or been achieved by means of, invention. Choice A (“been at the expense of”) would mean growth harmed or reduced invention, contradicting the pro-innovation stance. Choice C (“no bearing on”) claims no relationship between growth and invention, conflicting with the text’s claim that innovation fuels growth. Choice D (“reverence for”) is illogical grammatically—growth cannot “have reverence for” something—and does not express a causal relationship. Therefore, "come through" best fits both logic and tone."
+},
+"image_url": null
+}
+{
+"id": "0001V205",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Text Structure and Purpose",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "In what is now Washington state, the Tulalip Tribes operate the Hibulb Cultural Center. Relying on traditional knowledge to guide the design of exhibits, this institution presents Tulalip history and culture to the tribes' citizens. The Comanche Nation, a tribe in Oklahoma, employs a similar strategy in its own cultural center. Both centers contrast with museums that aren't Indigenous-led; when displaying Indigenous artifacts, such museums tend to anticipate mainly non-Indigenous audiences and rely on Euro-centric strategies for designing exhibits.",
+"question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+"choices": [
+"It suggests improvements to a particular tribal cultural center.",
+"It encourages tribal citizens to attend their local cultural center.",
+"It explains how one tribal cultural center differs from other tribal cultural centers.",
+"It provides a basic description of a particular tribal cultural center."
+],
+"correct_answer": [
+"D"
+],
+"explanation": "The underlined sentence describes what the Tulalip Tribes’ cultural center does (its guiding approach and purpose). The following sentences compare this approach to a similar one used by the Comanche Nation and contrast both with non–Indigenous-led museums. Thus, the underlined sentence functions as a straightforward description of the Tulalip center that sets up the later comparison and contrast, making choice D the most accurate. Choice A implies recommendations (not present), B implies persuasion to attend (not present), and C claims a contrast with other tribal centers (the next sentence says a tribal center uses a similar strategy, not a different one)."
+},
+"image_url": null
+}
+{
+"id": "0001V206",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Central Ideas and Details",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The following text is adapted from William Shakespeare’s 1609 poem “Sonnet 25.” In the poem, Shakespeare discusses those with wealth and prestige.\n\nLet those who are in favour with their stars\nOf public honour and proud titles boast,\nWhilst I, whom fortune of such triumph bars,\nUnlook’d for joy in that I honour most.\nGreat princes’ favourites their fair leaves spread\nBut as the marigold at the sun’s eye;\nAnd in themselves their pride lies buried,\nFor at a frown they in their glory die.",
+"question": "What is the main idea of the text?",
+"choices": [
+"The speaker considers the differences between his life and the lives of those considered to be of great fortune.",
+"The speaker desires to have the public stature of great princes.",
+"The speaker is finding inspiration in the stars and the sun.",
+"The speaker believes that fortune comes only to those who have found joy."
+],
+"correct_answer": [
+"A"
+],
+"explanation": "Across the lines, the speaker contrasts himself—barred by fortune from public triumph—with the favoured few who enjoy honours yet whose glory is fragile (“at a frown they in their glory die”). This contrast identifies the main idea as a comparison between his life and the lives of the fortunate, supporting choice A. Choices B–D introduce desires or claims the text does not make."
+},
+"image_url": null
+}
+{
+"id": "0001V207",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Text Structure and Purpose",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "This text is excerpted from Gloria Steinem, My Life on the Road. 2015 by Random House. The narrator, a writer, recalls her childhood in the United States of America.\n\nOn weeknights, people came from nearby farms and summer cottages to dance to a jukebox. My father dreamed up such attractions as a living chess game, inspired by his own love of chess, with costumed teenagers moving across the squares of the dance floor. On weekends, he booked the big dance bands of the 1930s and 1940s into this remote spot. People might come from as far away as Toledo or Detroit to dance to this live music on warm moonlit nights. Of course, paying the likes of Guy Lombardo or Duke Ellington or the Andrews Sisters meant that one rainy weekend could wipe out a whole summer’s profits, so there was always a sense of gambling. I think my father loved that, too.",
+"question": "Which choice best states the main purpose of the text?",
+"choices": [
+"Analyze the source of the father’s compulsive desire to travel",
+"Introduce the figures who play a role in the narrator’s remembrances",
+"Illustrate the father’s delusions of grandeur that harmed the family’s financial well-being",
+"Describe the father’s unique approach to living life"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "The paragraph depicts the father’s personality and lifestyle: inventing eye-catching events, booking famous bands, and embracing the risk that profits could vanish with one rainy weekend. The focus is to portray his distinctive, risk-friendly way of living, making choice D the best statement of purpose. Choices A–C introduce motives or consequences that the text does not analyze or assert as central."
+},
+"image_url": null
+}
+{
+"id": "0001V208",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Central Ideas and Details",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "This passage is adapted from William Maxwell, The Folded Leaf. ©1959 by William Maxwell. Originally published in 1945.\n\nApparently, he himself was not aware that there had been any change. He straightened his tie self-consciously and when Irma handed him a menu, he gestured with it so that the two women at the next table would notice the diamond ring on the fourth finger of his right hand. Both of these things, and also the fact that his hands showed signs of the manicurist, one can blame on the young man who had his picture taken with a derby hat on the back of his head, and also sitting with a girl on the curve of the moon. The young man had never for one second deserted Mr. Peters. He was always there, tugging at Mr. Peters’ elbow, making him do things that were not becoming in a man of forty-five.",
+"question": "Which choice best states the main idea of the text?",
+"choices": [
+"Mr. Peters neglects to spend any time with his family members.",
+"Mr. Peters behaves as if he is a younger version of himself.",
+"Mr. Peters is very conscious of symbols of wealth and power.",
+"Mr. Peters is preoccupied with the knowledge that he is growing old."
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The narrator describes Mr. Peters’s self-conscious displays (tie, diamond ring, manicured hands) and attributes them to a persistent “young man” within him who urges behavior “not becoming in a man of forty-five.” This metaphor shows he acts as if he were his younger self, supporting choice B. Choices A, C, and D miss the passage’s central idea."
+},
+"image_url": null
+}
+{
+"id": "0001V209",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Central Ideas and Details",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Consumers are negatively motivated by perceived “bad luck” days, such as Friday the 13th, because they feel as though events that occur on these days are out of their control. This belief contributes to approximately $900 million annually in lost worker productivity and similarly poor company sales in the United States alone. According to a team of researchers at the University of Cincinnati aiming to understand this phenomenon, incidental unluckiness, or unluckiness that happens to fall on a perceived “bad luck” day, briefly incapacitates consumers, causing them to feel less capable of taking actions that will lead to optimistic results. In contrast, when the same percentage of unfortunate events happens to consumers on perceived “normal” days, the consumer avoids any such incapacitation and is able to often choose the action with the highest possible benefit more readily.",
+"question": "According to the text, what was the conclusion reached by the University of Cincinnati researchers?",
+"choices": [
+"Consumers feel less able to control their outcomes and avoid negative situations on “bad luck” days, affecting the consumers’ responses to unfortunate events.",
+"Consumers are able to avoid negative outcomes by taking coordinated steps to ensure their days are positive on “bad luck” days.",
+"Consumers are not actually affected by “bad luck” days, and the perceived loss in productivity and sales is just a coincidence.",
+"Consumers are capable of choosing whether or not a “bad luck” day will affect them and do not experience a pressure to act a certain way on those days."
+],
+"correct_answer": [
+"A"
+],
+"explanation": "The researchers found that when unfortunate events occur on a perceived “bad luck” day, consumers are briefly incapacitated and feel less capable of taking actions that lead to good outcomes; on normal days, this incapacitation does not occur. This matches choice A. Choices B, C, and D contradict the text’s description."
+},
+"image_url": null
+}
+{
+"id": "0001V210",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Craft and Structure",
+"skill": "Cross-Text Connections",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Text 1\nPolar bears sustain themselves primarily by hunting seals on the Arctic sea ice, but rising ocean temperatures are causing the ice to diminish, raising concerns about polar bear population declines as these large predators’ seal-hunting habitats continue to shrink. A 2020 study examining polar bear populations across the Arctic concluded that populations affected by sea-ice loss are at great risk of extinction by the end of the twenty-first century.\n\nText 2\nMonitoring carried out by researchers from the Norwegian Polar Institute shows that the polar bear population on the Arctic archipelago of Svalbard remains stable and well nourished despite rapidly declining sea ice in recent years. The researchers attribute this population’s resilience in part to a shift in feeding strategies: in addition to hunting seals, the Svalbard polar bears have begun relying on a diet of reindeer meat and birds’ eggs.",
+"question": "Based on the texts, how would the researchers in Text 2 most likely respond to the conclusion presented in the underlined portion of Text 1?",
+"choices": [
+"By suggesting that it is likely incorrect about the rates at which warming ocean temperatures have caused sea ice to melt in the Arctic.",
+"By noting that it neglects the possibility of some polar bear populations adapting to changes in their environment.",
+"By arguing that it fails to account for polar bears’ reliance on a single seal-hunting strategy.",
+"By asserting that it overlooks polar bear populations that have not yet been affected by loss of seal hunting habitats."
+],
+"correct_answer": [
+"B"
+],
+"explanation": "Text 2 reports a stable, well-nourished Svalbard population that has adapted by expanding its diet to reindeer and birds’ eggs. This directly challenges Text 1’s extinction conclusion by highlighting adaptation, so the best response is that the conclusion neglects the possibility of adaptive strategies (Choice B)."
+},
+"image_url": null
+}
+{
+"id": "0001V211",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Inferences",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "To protect itself from predators such as snails, Trifolium repens (white clover) produces small amounts of cyanide in its leaves. These cyanide stores, however, are affected by the cold: if the plant’s leaves freeze, the internal system keeping T. repens safe from its own cyanide can rupture, potentially killing the plant. Therefore, T. repens plants in cities with colder climates must adapt accordingly. University of Toronto graduate student Ken Thompson noted that temperatures in city centers are warmer than those in city outskirts due to population density and subsequently questioned why more clover colonies are not found in the center of colder climate cities. He hypothesized that while the centers of colder climate cities may be warmer than the outskirts, this must in some way pose a significant challenge for T. repens, causing the plant to prefer the colder temperatures of a city’s outskirts.",
+"question": "Which finding, if true, would most directly weaken the student’s hypothesis?",
+"choices": [
+"The genes that control cyanide production in T. repens are also susceptible to changes in moisture and aridity in the plant’s habitats.",
+"In cold climate cities with wide temperature fluctuations, snails prey on T. repens more frequently in city centers than in city outskirts.",
+"T. repens growing in cities with warmer climates are consumed by snails at a similar rate to those growing in cities with colder climates.",
+"T. repens grows evenly throughout colder cities, but the population density of city centers leads to more frequent removal of T. repens clusters from those areas."
+],
+"correct_answer": [
+"D"
+],
+"explanation": "If clover actually grows evenly across a city and fewer center colonies result from more frequent removal by people (not from biological challenges tied to temperature), then the center does not pose the hypothesized challenge. This directly undermines the hypothesis, making Choice D the strongest weakening evidence."
+},
+"image_url": null
+}
+{
+"id": "0001V212",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Command of Evidence",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Antibiotic effectiveness against general infections and against MRSA (Methicillin-resistant Staphylococcus aureus) is shown in the table.\n\nAntibiotic | General Effectiveness % | MRSA Effectiveness %\nErythromycin | 31.94 | 26.92\nVancomycin | 100 | 100\nMupirocin | 90.28 | 73.08\nPenicillin | 5 | 0\nClindamycin | 83.33 | 69.23\nRifampicin | 86.11 | 61.54\n\nMRSA—Methicillin-resistant Staphylococcus aureus—is a type of bacteria that is frequently responsible for hospital-acquired infections and is known for being exceptionally resistant to common antibiotics. When a group of these medications were compared in terms of their ability to cure MRSA infections versus a variety of other infections, researchers found that an antibiotic could demonstrate a high level of general effectiveness but that the same medication could be significantly less effective in combating MRSA. For example, ______",
+"question": "Which choice most effectively uses data from the table to complete the example?",
+"choices": [
+"Erythromycin had a general effectiveness of nearly 32%, whereas its MRSA effectiveness was only about five points lower.",
+"Rifampicin showed a general effectiveness rate of more than 85%, whereas it was just over 60% effective against MRSA.",
+"Only Vancomycin was fully effective in combating both general and MRSA bacteria.",
+"Whereas Mupirocin was around 17% less effectiveness against MRSA than against general infections, the gap for Clindamycin was only about 14%."
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The statement to complete requires an example of an antibiotic that is highly effective generally but much less effective against MRSA. Rifampicin (≈86% general vs ≈62% MRSA) fits this pattern clearly, so Choice B best completes the example."
+},
+"image_url": exist
+}
+{
+"id": "0001V213",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Command of Evidence",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "“The Author to Her Book” is a 1678 poem by Anne Bradstreet. In the poem, Anne implies that if perfection can’t be achieved, the artist at some point has to accept what they’ve made—and be done with it, ______.",
+"question": "Which quotation from “The Author to Her Book” most effectively illustrates the claim?",
+"choices": [
+"“In this array ’mongst Vulgars mayst thou roam / In Criticks hands, beware thou dost not come; / And take thy way where yet thou art not known, / If for thy Father askt, say, thou hadst none: / And for thy Mother, she alas is poor, / Which caused her thus to send thee out of door.”",
+"“I washed thy face, but more defects I saw, / And rubbing off a spot, still made a flaw. / I stretched the joints to make thee even feet, / Yet still thou run’st more hobling then is meet; / In better dress to trim thee was my mind, / But nought save home-spun Cloth, i’ th’ house I find.”",
+"“At thy return my blushing was not small, / My rambling brat (in print) should mother call, / cast thee as one unfit for light, / Thy Visage was so irksome in my sight; / Yet being mine own, at length affection would / Thy blemishes amend, if so I could.”",
+"“Thou ill-form’d offspring of my feeble brain, / Who after birth didst by my side remain, / Till snatcht from thence by friends, less wise than true, / Who thee abroad, expos’d to publick view, / Made thee in raggs, halting to th’ press to trudge, / Where errors were not lessened (all may judge).”"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "Choice B shows the speaker’s repeated attempts to fix flaws and the ultimate recognition that only “home-spun Cloth” is available—capturing the idea of accepting imperfections and ceasing revision. The other options emphasize embarrassment, apology, or public exposure rather than acceptance."
+},
+"image_url": null
+}
+{
+"id": "0001V214",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Inferences",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The concept of virtual water is the idea that water is embedded in non-liquid commodities that are traded, such as wheat. If a country imports a certain amount of wheat, it is also saving itself the water required to grow the equivalent amount of wheat. If a country exports wheat, it is also exporting the virtual water associated with growing the wheat. Because virtual water by definition is not a tangible resource, it can be relatively easy for a country to fail to account for the impact of its imports and exports on its water supply. Therefore, this suggests that ____",
+"question": "Which choice most logically completes the text?",
+"choices": [
+"countries should export commodities only if they have a surplus of real water available for use.",
+"countries may accidentally exacerbate a water scarcity if they do not account for virtual water in their trades with other countries.",
+"virtual water can be traded the same way as all other goods and services.",
+"countries with a water shortage should partner with countries with a water surplus in order to augment their supplies."
+],
+"correct_answer": [
+"B"
+],
+"explanation": "If nations overlook the water embedded in traded goods, they may make trade decisions that worsen their actual water scarcity. Thus the logical completion is that failing to account for virtual water can accidentally exacerbate scarcity (Choice B)."
+},
+"image_url": null
+}
+{
+"id": "0001V215",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Information and Ideas",
+"skill": "Inferences",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Extreme cold weather endangers a plant’s survival as low temperatures freeze cell membranes, which in turn decreases the plant’s epidermal thickness. When temperatures reach a low but non-lethal range from 0–15 degrees Celsius, plants respond by increasing the rigidity of their cells, protecting damage to the cell membrane to some extent. But a plant’s long-term survival depends on its ability to evolve epigenetic, or environmentally- driven, adaptations, such as the ability to produce anti-freeze proteins that inhibit freezing in plant cells even at below-freezing temperatures. Agricultural scientists experimenting on Zea mays (maize) crops have successfully transferred single genes that have encoded anti-freeze proteins into the plants and allowed Z. mays to survive up to one degree below freezing, suggesting that ___",
+"question": "Which choice most logically completes the text?",
+"choices": [
+"anti-freeze proteins are capable of protecting Z. mays crops if their cells are not too rigid.",
+"Z. mays is one of the only types of crops that will accept a single gene transfer.",
+"if Z. mays plants can evolve this adaptation on their own, the range of low temperatures they can endure may increase.",
+"anti-freeze proteins are incapable of adequately protecting Z. mays plants from low temperatures."
+],
+"correct_answer": [
+"C"
+],
+"explanation": "The reported gene transfer lets Z. mays survive below freezing; logically, if plants could evolve this adaptation independently, they could endure even lower temperatures. Choices A, B, and D either add unsupported conditions or contradict the evidence."
+},
+"image_url": null
+}
+{
+"id": "0001V216",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Form, Structure, and Sense",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Objects orbiting in the outer solar system between Jupiter and Neptune, such as 2010 BL4, a 16 kilometer wide body first detected in 2010, ___ both asteroidal and comet like characteristics, being closer in size and appearance to asteroids but traveling in an elliptical orbit more closely resembling that of comets.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"exhibits",
+"exhibit",
+"is exhibiting",
+"has exhibited"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The subject is the plural noun “Objects …,” so the verb must be the plural simple present “exhibit.”"
+},
+"image_url": null
+}
+{
+"id": "0001V217",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Form, Structure, and Sense",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The cacao bean is the dried and fully fermented fatty bean of the cacao tree (Theobroma cacao). _____ the source of cocoa butter and solids, including chocolate, as well as an ingredient in many Mesoamerican dishes such as molé and tejate.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"They are",
+"These are",
+"It is",
+"One is"
+],
+"correct_answer": [
+"C"
+],
+"explanation": "The singular subject is “The cacao bean,” so the correct pronoun and verb are “It is.”"
+},
+"image_url": null
+}
+{
+"id": "0001V218",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Boundaries",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "By contrast, the second (“Silver”) age of comics was marked by characters that, though somewhat simplistic by today’s standards, were more “realistic” than their Golden Age counterparts. In addition to super villains, the new, soon-to-be-iconic characters of the ______ Spider-Man, the Fantastic Four, and the Hulk among them—had to cope with mundane, real-life problems, including paying the rent, dealing with family squabbles, and facing anger, loneliness, and ostracism. Their interior lives were richer and their motivations more complex.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"age:",
+"age;",
+"age,",
+"age—"
+],
+"correct_answer": [
+"C"
+],
+"explanation": "A comma correctly introduces the appositive list of characters after “the … age.”"
+},
+"image_url": null
+}
+{
+"id": "0001V219",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Boundaries",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "While worrisome, the decline of traditional print media could not entail the end of investigative journalism. Although many newsrooms have reduced their staff, some still employ investigative reporters. Nonprofit ___ the Organized Crime and Corruption Reporting Project has begun to fill the void created by staff losses at newspapers and magazines. Enterprising freelance reporters, newly funded by nonprofits, make extensive use of social media, including blogs and Twitter, to foster a public conversation about key issues.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"enterprises such as",
+"enterprises: such as",
+"enterprises such, as",
+"enterprises, such as"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "The phrase “such as” introduces an essential example and should not be set off with commas or a colon."
+},
+"image_url": null
+}
+{
+"id": "0001V220",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Boundaries",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Not all research into regional English varieties requires such time, effort, and resources, however. Today’s researchers have found that the veritable army of trained volunteers traveling the country conducting face-to-face interviews can sometimes be ___ the vast array of individuals volunteering details about their lives—and, inadvertently, their language—through social media.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"replaced by another army",
+"replaced—by another army,",
+"replaced by another army,",
+"replaced by another army:"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "A colon is appropriate to introduce the explanatory restatement (“the vast array of individuals … through social media”)."
+},
+"image_url": null
+}
+{
+"id": "0001V221",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Standard English Conventions",
+"skill": "Boundaries",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Artists such as these Brooklyn performers find that crowdfunding exacerbates problems that already exist, ______ while more complex work goes unnoticed. Time that could be used creating art is spent devising clever perks to draw the attention of potential contributors. In addition, audiences may contain many “free riders,” who did not make contributions.",
+"question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+"choices": [
+"Work, that is easily understood and appreciated, is supported,",
+"Work that is easily understood and appreciated, is supported,",
+"Work that is easily understood, and appreciated is supported",
+"Work—that is easily understood and appreciated—is supported,"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "Option D uses em dashes to set off the nonessential descriptive phrase and keeps the sentence grammatically correct before the coordinating conjunction “while.”"
+},
+"image_url": null
+}
+{
+"id": "0001V222",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Expression of Ideas",
+"skill": "Transitions",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "As the year 2000 approached, concerns about computer software’s ability to distinguish between the 1900s and 2000s devolved into a public hysteria known as the “Y2K Scare.” A lack of information regarding this technological predicament led to supply rushes in preparation for disaster. However, the ushering in of a new year proved anticlimactic, and no disaster came. The apocalyptic narrative surrounding the Y2K incident, ____ should serve as a cautionary tale about succumbing to mass hysteria and sensationalism.",
+"question": "Which choice completes the text with the most logical transition?",
+"choices": [
+"conversely,",
+"therefore,",
+"moreover,",
+"in other words,"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "Because no disaster occurred, it follows that the episode should serve as a cautionary tale; “therefore” supplies the logical result."
+},
+"image_url": null
+}
+{
+"id": "0001V223",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Expression of Ideas",
+"skill": "Transitions",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "An idealized “pastoral life” has attracted Americans for a long time, and the belief that there is solace in nature is woven deeply into American literature. Henry David Thoreau was one of the first prominent voices heralding the virtues of the natural world, as reflected in his acclaimed work Walden. ____ contemporary writers like Mary Oliver continue this tradition of extolling nature’s tranquility amidst the tumult of contemporary life.",
+"question": "Which choice completes the text with the most logical transition?",
+"choices": [
+"Thus,",
+"Similarly,",
+"Therefore,",
+"To that end,"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "Mary Oliver’s continuation of the tradition parallels Thoreau’s earlier example; “Similarly,” draws that parallel."
+},
+"image_url": null
+}
+{
+"id": "0001V224",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Expression of Ideas",
+"skill": "Transitions",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "In 2018, NASA launched the Parker Solar Probe to study the Sun’s corona, the outermost region of the Sun’s atmosphere. The probe’s innovative technology enables it to sustain extreme temperatures and gather invaluable data on the Sun’s functioning. ___ the Parker Solar Probe aims to study solar wind, charged particles that can majorly affect Earth’s atmosphere.",
+"question": "Which choice completes the text with the most logical transition?",
+"choices": [
+"Additionally,",
+"Hence,",
+"Instead,",
+"Specifically,"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "The sentence adds another purpose of the mission; “Additionally,” provides the additive transition."
+},
+"image_url": null
+}
+{
+"id": "0001V225",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Expression of Ideas",
+"skill": "Rhetorical Synthesis",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "While searching a topic, a student has taken the following notes:\n• The El Pinito Mountains are a mountain range located in northwestern Mexico.\n• The range is one of the dozens of “sky islands” in the southwestern US and northwestern Mexico.\n• A sky island is an isolated mountain range whose environment differs drastically from that of the surrounding lowlands.\n• The US Forest Service (USFS) said, “The mountains are ‘islands’ surrounded by deserts that are ‘seas.’”\n• The USFS said, “Each Sky Island is a unique ecosystem.”\nThe student wants to provide an example of a sky island.",
+"question": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+"choices": [
+"Sky islands are isolated mountain ranges whose environments differ drastically from that of the surrounding lowlands; as the USFS puts it, the mountains are “islands” surrounded by deserts that are “seas.”",
+"The USFS considers each of the sky islands, whose environments differ drastically from that of the surrounding lowlands, to be a “unique ecosystem.”",
+"There are dozens of sky islands in the southwestern US and northwestern Mexico, such as the El Pinito Mountains.",
+"In the southwestern US and northwestern Mexico, there are dozens of sky islands: isolated mountain ranges whose environments differ drastically from that of the surrounding lowlands."
+],
+"correct_answer": [
+"C"
+],
+"explanation": "The task is to give an example. Choice C directly supplies one—“the El Pinito Mountains”—and uses relevant note details."
+},
+"image_url": null
+}
+{
+"id": "0001V226",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Expression of Ideas",
+"skill": "Rhetorical Synthesis",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "While researching a topic, a student has taken the following notes:\n• Wildlife corridors are areas that are designed to link habitats together.\n• The goal is to promote diversity and safe movement of species so populations can intermix and have a larger gene pool rather than become isolated.\n• Animals can use wildlife corridors to find food, water, and other resources.\n• The concept is consistent with farming, forestry, and conservation efforts because corridors can take different forms.\n• Various options include “stepping stones” of native vegetation, bridges for animals to cross roads, and removal of fences around private property.\nThe student wants to provide an explanation and example of wildlife corridors.",
+"question": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+"choices": [
+"Wildlife corridors help to connect habitats together and provide animals with various resources.",
+"Safe paths for animals around residential areas, busy roads, and bodies of water serve as wildlife corridors for animal movement.",
+"Wildlife corridors, such as dedicated animal crossings, contribute towards biodiversity and conservation efforts.",
+"Wildlife corridors, such as wildlife crossings on roads, are areas that connect habitats and enable animals to navigate around for resources."
+],
+"correct_answer": [
+"D"
+],
+"explanation": "Choice D defines wildlife corridors (areas that connect habitats and enable movement/resources) and includes a concrete example (wildlife crossings on roads)."
+},
+"image_url": null
+}
+{
+"id": "0001V227",
+"subject": "SAT",
+"section": "Reading and Writing",
+"category": "Expression of Ideas",
+"skill": "Rhetorical Synthesis",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "While researching a topic, a student has taken the following notes:\n• Some US reformers sought to improve society in the 1800s by building utopias.\n• A utopia is a community intended to represent a perfect society based on a specific set of principles.\n• One such community was Brook Farm near Boston, Massachusetts.\n• It was founded in 1841 by writer George Ripley.\n• Ripley wrote in a letter that his goal for Brook Farm was “to guarantee the highest mental freedom, by providing all with labor, adapted to their tastes and talents, and securing to them the fruits of their industry.”\nThe student wants to explain the goal of Brook Farm using a quotation from George Ripley.",
+"question": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+"choices": [
+"Founded by George Ripley near Boston, Massachusetts, Brook Farm was part of a trend in the 1800s, when reformers in the United States built utopias.",
+"Utopias, such as Brook Farm, founded by George Ripley in 1841, were based on a specific set of principles intended to create a perfect society.",
+"Established in 1841, Brook Farm was a utopian community created to “guarantee the highest mental freedom, by providing all with labor, adapted to their tastes and talents, [and] the fruits of their industry,” according to founder George Ripley.",
+"In a letter, writer George Ripley explained his goal to “guarantee the highest mental freedom.”"
+],
+"correct_answer": [
+"C"
+],
+"explanation": "Choice C quotes Ripley to state the goal of Brook Farm and adds concise context, fully satisfying the prompt."
+},
+"image_url": null
+}
+{
+"id": "0001M101",
+"subject": "SAT",
+"section": "Math",
+"category": "Algebra",
+"skill": "Linear equations in one variable",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "If <math><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>=</mo><mn>16</mn></mrow></math>, what is the value of <math><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow></math>?",
+"choices": [
+"2",
+"4",
+"6",
+"8"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "From <math><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>=</mo><mn>16</mn></mrow></math> we get <math><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow></math>; then <math><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>8</mn></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M102",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Ratios, rates, proportional relationships, and units",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "It took 90 hours to paint a building that has a surface area of 18,000 square feet. If the building was painted at a constant rate, at what rate, in square feet per hour, was the building painted?",
+"question": "It took 90 hours to paint a building that has a surface area of 18,000 square feet. If the building was painted at a constant rate, at what rate, in square feet per hour, was the building painted?",
+"choices": [
+"100",
+"200",
+"400",
+"500"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "Rate = <math><mfrac><mn>18000</mn><mn>90</mn></mfrac></math> = <math><mn>200</mn></math> square feet per hour."
+},
+"image_url": null
+}
+{
+"id": "0001M103",
+"subject": "SAT",
+"section": "Math",
+"category": "Algebra",
+"skill": "Systems of two linear equations in two variables",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "The equations in a system are graphed in the xy-plane shown. Which of the following ordered pairs (x, y) is the solution to this system?",
+"choices": [
+"(0, −4)",
+"(0, 3)",
+"(2, 0)",
+"(2, 2)"
+],
+"correct_answer": [
+"C"
+],
+"explanation": "The lines intersect at <math><mrow>(<mn>2</mn>,<mn>0</mn>)</mrow></math>."
+},
+"image_url": exist
+}
+{
+"id": "0001M104",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Ratios, rates, proportional relationships, and units",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "A wheel rotates at a constant rate. If the wheel completes 2 rotations in 10 seconds, how many rotations does it complete in 30 seconds?",
+"choices": [
+"22",
+"20",
+"6",
+"5"
+],
+"correct_answer": [
+"C"
+],
+"explanation": "Proportionally, <math><mrow><mn>2</mn><mo>÷</mo><mn>10</mn><mo>=</mo><mn>0.2</mn></mrow></math> rotations per second; in 30 seconds: <math><mrow><mn>0.2</mn><mo>×</mo><mn>30</mn><mo>=</mo><mn>6</mn></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M105",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Ratios, rates, proportional relationships, and units",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "A veterinarian recommends that a certain puppy eat 21 ounces of puppy food per day. At this rate, how many ounces of puppy food are recommended per week?",
+"choices": [
+"3",
+"14",
+"28",
+"147"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "<math><mrow><mn>21</mn><mo>×</mo><mn>7</mn><mo>=</mo><mn>147</mn></mrow></math> ounces."
+},
+"image_url": null
+}
+{
+"id": "0001M106",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Two-variable data: Models and scatterplots",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The scatterplot shows the percent of US adults who owned a cell phone from 2006 through 2011. A line of best fit for the data is also shown.",
+"question": "Which of the following linear functions could be the equation for the line of best fit, where <math><mrow><mi>p</mi>(<mi>x</mi>)</mrow></math> is the percent of US adults who owned a cell phone, <math><mi>x</mi></math> is the number of years since 2006, and <math><mrow><mn>0</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>5</mn></mrow></math>?",
+"choices": [
+"<math><mrow><mi>p</mi>(<mi>x</mi>)<mo>=</mo><mo>−</mo><mn>3</mn><mi>x</mi></mrow></math>",
+"<math><mrow><mi>p</mi>(<mi>x</mi>)<mo>=</mo><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>73</mn></mrow></math>",
+"<math><mrow><mi>p</mi>(<mi>x</mi>)<mo>=</mo><mn>3</mn><mi>x</mi></mrow></math>",
+"<math><mrow><mi>p</mi>(<mi>x</mi>)<mo>=</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>73</mn></mrow></math>"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "Slope ≈ <math><mfrac><mn>15</mn><mn>5</mn></mfrac></math>=<math><mn>3</mn></math> and intercept ≈ <math><mn>73</mn></math>."
+},
+"image_url": exist
+}
+{
+"id": "0001M107",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Ratios, rates, proportional relationships, and units",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "Approximately how many kilograms are equivalent to 88 pounds? (Use 1 kilogram = 2.2 pounds)",
+"choices": [
+"40",
+"44",
+"176",
+"194"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "<math><mrow><mn>88</mn><mo>÷</mo><mn>2.2</mn><mo>=</mo><mn>40</mn></mrow></math> kilograms."
+},
+"image_url": null
+}
+{
+"id": "0001M108",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Probability and conditional probability",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "During a recent week, a travel agent booked a total of 50 vacation packages. If one of the 50 vacation packages is selected at random, the probability that it includes airfare is 0.4. How many of the 50 vacation packages that the travel agent booked include airfare?",
+"choices": [
+"4",
+"20",
+"40",
+"50"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "<math><mrow><mn>0.4</mn><mo>×</mo><mn>50</mn><mo>=</mo><mn>20</mn></mrow></math> packages."
+},
+"image_url": null
+}
+{
+"id": "0001M109",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "One-variable data: Distributions and measures of center and spread",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The dot plots show 13 data values from group I and 13 data values from group II.",
+"question": "Which of the following statements best compares the means and standard deviations of the values for each group?",
+"choices": [
+"The mean of group I is greater than the mean of group II, and the standard deviation of group I is greater than the standard deviation of group II.",
+"The mean of group II is greater than the mean of group I, and the standard deviation of group II is greater than the standard deviation of group I.",
+"The mean of group I is greater than the mean of group II, but the standard deviations of group I and group II are the same.",
+"The mean of group II is greater than the mean of group I, but the standard deviations of group I and group II are the same."
+],
+"correct_answer": [
+"C"
+],
+"explanation": "Group I is centered at larger values; spreads appear similar."
+},
+"image_url": exist
+}
+{
+"id": "0001M110",
+"subject": "SAT",
+"section": "Math",
+"category": "Advanced Math",
+"skill": "Equivalent expressions",
+"difficulty": "Medium",
+"type": "grid-in",
+"question": {
+"paragraph": "In the equation above, p is a constant greater than 1.",
+"question": "<math><mrow><mroot><msup><mi>p</mi><mn>2</mn></msup><mn>3</mn></mroot><mo>=</mo><mroot><msup><mi>p</mi><mi>t</mi></msup><mn>5</mn></mroot></mrow></math> What is the value of <math><mi>t</mi></math>?",
+"choices": null,
+"correct_answer": [
+"10/3"
+],
+"explanation": "<math><mrow><msup><mi>p</mi><mfrac><mn>2</mn><mn>3</mn></mfrac></msup><mo>=</mo><msup><mi>p</mi><mfrac><mi>t</mi><mn>5</mn></mfrac></msup></mrow></math> ⇒ <math><mrow><mi>t</mi><mo>=</mo><mfrac><mn>10</mn><mn>3</mn></mfrac></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M111",
+"subject": "SAT",
+"section": "Math",
+"category": "Advanced Math",
+"skill": "Equivalent expressions",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "Which of the following expressions is equivalent to <math><mrow><mfrac><mrow><mn>6</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mrow><mn>2</mn><mi>x</mi></mrow></mfrac></mrow></math>, where <math><mrow><mi>x</mi><mo>≠</mo><mn>0</mn></mrow></math>?",
+"choices": [
+"<math><mrow><mn>3</mn><mo>+</mo><mfrac><mn>2</mn><mi>x</mi></mfrac></mrow></math>",
+"<math><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow></math>",
+"<math><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>x</mi></mrow></mfrac></mrow></math>",
+"<math><mrow><mn>3</mn><mo>+</mo><mn>2</mn><mi>x</mi></mrow></math>"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "<math><mrow><mfrac><mrow><mn>6</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mrow><mn>2</mn><mi>x</mi></mrow></mfrac><mo>=</mo><mn>3</mn><mo>+</mo><mfrac><mn>2</mn><mi>x</mi></mfrac></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M112",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Evaluating statistical claims: Observational studies and experiments",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "During a basketball tournament, the number of teams playing in each round is half the number of teams playing in the previous round.",
+"question": "Which of the following types of functions best models the number of teams playing as a function of the number of the round being played?",
+"choices": [
+"Decreasing linear",
+"Increasing linear",
+"Decreasing exponential",
+"Increasing exponential"
+],
+"correct_answer": [
+"C"
+],
+"explanation": "Each round multiplies by <math><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow></math>, so it is exponential decay."
+},
+"image_url": null
+}
+{
+"id": "0001M113",
+"subject": "SAT",
+"section": "Math",
+"category": "Geometry and Trigonometry",
+"skill": "Lines, angles, and triangles",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "In the xy-plane shown, AC and CD are congruent. Point E (not shown), with coordinates (x, y), will be placed on the plane so that ΔDEC is congruent to ΔABC.",
+"question": "Which of the following could be the value of y?",
+"choices": [
+"2",
+"3",
+"5",
+"7"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "Because ΔDEC is congruent to ΔABC with C corresponding to C, point E corresponds to B and thus has B’s y-coordinate, which is 3."
+},
+"image_url": exist
+}
+
+{
+"id": "0001M114",
+"subject": "SAT",
+"section": "Math",
+"category": "Advanced Math",
+"skill": "Nonlinear functions",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The function shown models the relationship between the profit P(x), in thousands of dollars, a company makes, and x, the number of product units sold.",
+"question": "<math><mrow><mi>P</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mo>−</mo><mn>0.09</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>26.8</mn><mi>x</mi><mo>−</mo><mn>24.5</mn></mrow></math> Which of the following is the best interpretation of the value <math><mrow><mo>−</mo><mn>24.5</mn></mrow></math> in this context?",
+"choices": [
+"The maximum profit, in thousands of dollars, the company can make from selling this product.",
+"The profit, in thousands of dollars, when 0 product units are sold.",
+"The number, in thousands, of product units sold to make a profit of 0 dollars.",
+"The number, in thousands, of product units sold to maximize the profit made."
+],
+"correct_answer": [
+"B"
+],
+"explanation": "The constant term is the y-intercept P(0), the profit (in thousands of dollars) when 0 units are sold."
+},
+"image_url": null
+}
+
+{
+"id": "0001M115",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "One-variable data: Distributions and measures of center and spread",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "In 2016, an energy company recorded the number of homes powered by solar energy in nine US states the company serviced. If the company excluded California and Colorado from the data set, which of the following best describes how the mean and median number of homes powered by solar energy would change?",
+"question": "Choose one.",
+"choices": [
+"The mean and median would both remain unchanged.",
+"The mean and median would both decrease.",
+"The mean would remain unchanged, and the median would decrease.",
+"The mean would decrease, and the median would remain unchanged."
+],
+"correct_answer": [
+"D"
+],
+"explanation": "Removing very large California greatly lowers the mean; removing small Colorado has little effect. The median remains 191 in both sets."
+},
+"image_url": exist
+}
+
+{
+"id": "0001M116",
+"subject": "SAT",
+"section": "Math",
+"category": "Algebra",
+"skill": "Systems of two linear equations in two variables",
+"difficulty": "Easy",
+"type": "grid-in",
+"question": {
+"paragraph": null,
+"question": "If <math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo><mo>+</mo><mo>(</mo><mi>y</mi><mo>−</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>43</mn></mrow></math> and <math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo><mo>−</mo><mo>(</mo><mi>y</mi><mo>−</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>67</mn></mrow></math>, and <math><mrow>(<mi>x</mi>,<mi>y</mi>)</mrow></math> is the solution to the system of equations above, what is the value of <math><mrow><mn>4</mn><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow></math>?",
+"choices": null,
+"correct_answer": [
+"220"
+],
+"explanation": "Add and subtract to get x+y=42 and x−y=62 → x=52. Then 4(x+3)=4·55=220."
+},
+"image_url": null
+}
+
+{
+"id": "0001M117",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Two-variable data: Models and scatterplots",
+"difficulty": "Medium",
+"type": "grid-in",
+"question": {
+"paragraph": "The points on the scatterplot for each day show the number of times a specific mutation was observed in a culture of a certain strain of cells. A line of best fit for the data is also shown.",
+"question": "For how many of the observations was the number of mutations less than predicted by the line of best fit?",
+"choices": null,
+"correct_answer": [
+"2"
+],
+"explanation": "Two plotted points lie below the line of best fit."
+},
+"image_url": exist
+}
+
+{
+"id": "0001M118",
+"subject": "SAT",
+"section": "Math",
+"category": "Algebra",
+"skill": "Linear equations in one variable",
+"difficulty": "Easy",
+"type": "grid-in",
+"question": {
+"paragraph": "The function g is defined above.",
+"question": "<math><mrow><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>141</mn></mrow></math> For what value of <math><mi>x</mi></math> does <math><mrow><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>71</mn></mrow></math>?",
+"choices": null,
+"correct_answer": [
+"106"
+],
+"explanation": "Solve 2x−141=71 → x=106."
+},
+"image_url": null
+}
+
+{
+"id": "0001M119",
+"subject": "SAT",
+"section": "Math",
+"category": "Advanced Math",
+"skill": "Nonlinear equations in one variable and systems of equations in two variables",
+"difficulty": "Medium",
+"type": "grid-in",
+"question": {
+"paragraph": null,
+"question": "<math><mrow><mn>4</mn><msup><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>9</mn><msup><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mn>2</mn></msup></mrow></math> If <math><mrow><mi>x</mi><mo>=</mo><mi>c</mi></mrow></math> is a solution to the equation above and <math><mrow><mi>c</mi><mo>></mo><mn>0</mn></mrow></math>, what is the value of <math><mi>c</mi></math>?",
+"choices": null,
+"correct_answer": [
+"12/5"
+],
+"explanation": "2|x−3|=3|x−2| → x=0 or x=12/5. With c>0, c=12/5."
+},
+"image_url": null
+}
+
+{
+"id": "0001M120",
+"subject": "SAT",
+"section": "Math",
+"category": "Geometry and Trigonometry",
+"skill": "Area and volume",
+"difficulty": "Medium",
+"type": "grid-in",
+"question": {
+"paragraph": "The volume of a rectangular prism with a square base is 6000 cubic inches. The area of each of the four lateral faces is 300 square inches.",
+"question": "What is the area, in square inches, of the square base?",
+"choices": null,
+"correct_answer": [
+"400"
+],
+"explanation": "Let side s, height h. From a lateral face, sh=300 → h=300/s. Volume s^2h=6000 → s=20 → base area s^2=400."
+},
+"image_url": null
+}
+
+{
+"id": "0001M121",
+"subject": "SAT",
+"section": "Math",
+"category": "Advanced Math",
+"skill": "Nonlinear equations in one variable and systems of equations in two variables",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "In the equation shown, k is a constant.",
+"question": "<math><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mi>k</mi><mo>=</mo><mn>0</mn></mrow></math> If the equation has no real solutions, which of the following could be the value of <math><mi>k</mi></math>?",
+"choices": [
+"6",
+"4",
+"3",
+"2"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "Discriminant 16−4k<0 ⇒ k>4. Only 6 satisfies this."
+},
+"image_url": null
+}
+
+{
+"id": "0001M122",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Percentages",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Kendall Park offers 2 cabins for rent. The rental fee for each cabin depends on the season of the year. The rental fees this fall are 20% higher than they were last fall.",
+"question": "If Jerome rented the rustic cabin for 6 days last fall, what was the total cost of his rental?",
+"choices": [
+"$450",
+"$540",
+"$575",
+"$648"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "This fall’s rustic fee is $90; last fall’s was 90/1.20=$75. For 6 days: 6×$75=$450."
+},
+"image_url": exist
+}
+{
+"id": "0001M201",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Percentages",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "If <math><mrow><mi>n</mi><mo>></mo><mn>0</mn></mrow></math>, which of the following is equivalent to <mi>n</mi> decreased by 20%?",
+"choices": [
+"0.2n",
+"0.8n",
+"1.2n",
+"1.8n"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "Decreasing a value by 20% multiplies it by <math><mrow><mn>1</mn><mo>−</mo><mn>0.20</mn><mo>=</mo><mn>0.80</mn></mrow></math>; thus the result is <math><mrow><mn>0.8</mn><mi>n</mi></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M202",
+"subject": "SAT",
+"section": "Math",
+"category": "Algebra",
+"skill": "Linear equations in two variables",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Which of the following is an equation of line <mi>AB</mi> in the <mi>xy</mi>-plane shown?",
+"question": "Which of the following is an equation of line <mi>AB</mi> in the <mi>xy</mi>-plane shown?",
+"choices": [
+"<math><mrow><mn>10</mn><mi>x</mi><mo>+</mo><mn>6</mn><mi>y</mi><mo>=</mo><mo>−</mo><mn>60</mn></mrow></math>",
+"<math><mrow><mn>10</mn><mi>x</mi><mo>−</mo><mn>6</mn><mi>y</mi><mo>=</mo><mo>−</mo><mn>60</mn></mrow></math>",
+"<math><mrow><mn>10</mn><mi>x</mi><mo>+</mo><mn>6</mn><mi>y</mi><mo>=</mo><mn>60</mn></mrow></math>",
+"<math><mrow><mn>10</mn><mi>x</mi><mo>−</mo><mn>6</mn><mi>y</mi><mo>=</mo><mn>60</mn></mrow></math>"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "Line <math><mi>AB</mi></math> passes through <math><mrow>(<mo>−</mo><mn>6</mn>,<mn>0</mn>)</mrow></math> and <math><mrow>(<mn>0</mn>,<mo>−</mo><mn>10</mn>)</mrow></math>. Its slope is <math><mrow><mfrac><mrow><mo>−</mo><mn>10</mn></mrow><mn>6</mn></mfrac><mo>=</mo><mo>−</mo><mfrac><mn>5</mn><mn>3</mn></mfrac></mrow></math>, and an equation is <math><mrow><mn>10</mn><mi>x</mi><mo>+</mo><mn>6</mn><mi>y</mi><mo>=</mo><mo>−</mo><mn>60</mn></mrow></math>."
+},
+"image_url": exist
+}
+{
+"id": "0001M203",
+"subject": "SAT",
+"section": "Math",
+"category": "Geometry and Trigonometry",
+"skill": "Right triangles and trigonometry",
+"difficulty": "Medium",
+"type": "grid-in",
+"question": {
+"paragraph": "In the right triangle above, <math><mrow><mi>sin</mi><mi>θ</mi><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math>. If <math><mrow><mi>A</mi><mi>C</mi><mo>=</mo><msqrt><mi>n</mi></msqrt></mrow></math>, what is the value of <mi>n</mi>?",
+"question": "In the right triangle above, <math><mrow><mi>sin</mi><mi>θ</mi><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math>. If <math><mrow><mi>A</mi><mi>C</mi><mo>=</mo><msqrt><mi>n</mi></msqrt></mrow></math>, what is the value of <mi>n</mi>?",
+"choices": null,
+"correct_answer": [
+"84"
+],
+"explanation": "Since <math><mrow><mi>sin</mi><mi>θ</mi><mo>=</mo><mfrac><mi>opposite</mi><mi>hypotenuse</mi></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math> and the hypotenuse <math><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mn>10</mn></mrow></math>, the opposite side <math><mrow><mi>B</mi><mi>C</mi><mo>=</mo><mn>4</mn></mrow></math>. With right angle at <math><mi>C</mi></math>, <math><mrow><msup><mi>A</mi><mi>B</mi></msup><mo>=</mo><msup><mi>A</mi><mi>C</mi></msup><mo>+</mo><msup><mi>B</mi><mi>C</mi></msup></mrow></math> gives <math><mrow><msup><mi>A</mi><mi>C</mi></msup><mo>=</mo><mn>100</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>84</mn></mrow></math>, so <math><mrow><mi>A</mi><mi>C</mi><mo>=</mo><msqrt><mn>84</mn></msqrt></mrow></math>."
+},
+"image_url": exist
+}
+{
+"id": "0001M204",
+"subject": "SAT",
+"section": "Math",
+"category": "Algebra",
+"skill": "Systems of two linear equations in two variables",
+"difficulty": "Easy",
+"type": "grid-in",
+"question": {
+"paragraph": null,
+"question": "<math><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>16</mn></mrow></math>\n<math><mrow><mn>6</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>28</mn></mrow></math>\nIf the system of equations above has solution <math><mrow>(<mi>x</mi>,<mi>y</mi>)</mrow></math>, what is the value of <math><mrow><mi>x</mi><mo>+</mo><mi>y</mi></mrow></math>?",
+"choices": null,
+"correct_answer": [
+"6"
+],
+"explanation": "Subtract the equations: <math><mrow><mn>3</mn><mi>x</mi><mo>=</mo><mn>12</mn></mrow></math> so <math><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow></math>. Then <math><mrow><mn>3</mn><mo>(</mo><mn>4</mn><mo>)</mo><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>16</mn></mrow></math> gives <math><mrow><mi>y</mi><mo>=</mo><mn>2</mn></mrow></math>, hence <math><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>6</mn></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M205",
+"subject": "SAT",
+"section": "Math",
+"category": "Advanced Math",
+"skill": "Nonlinear equations in one variable and systems of equations in two variables",
+"difficulty": "Easy",
+"type": "grid-in",
+"question": {
+"paragraph": "If the <mi>xy</mi>-plane, the graph of <math><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow></math>, where <mi>b</mi> and <mi>c</mi> are constants, has <mi>x</mi>-intercepts at <math><mrow><mi>x</mi><mo>=</mo><mo>−</mo><mn>2</mn></mrow></math> and <math><mrow><mi>x</mi><mo>=</mo><mo>−</mo><mn>6</mn></mrow></math>.",
+"question": "What is the value of <math><mi>b</mi></math>?",
+"choices": null,
+"correct_answer": [
+"8"
+],
+"explanation": "Roots <math><mrow><mo>−</mo><mn>2</mn></mrow></math> and <math><mrow><mo>−</mo><mn>6</mn></mrow></math> imply <math><mrow><mi>y</mi><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>12</mn></mrow></math>, so <math><mrow><mi>b</mi><mo>=</mo><mn>8</mn></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M206",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Percentages",
+"difficulty": "Easy",
+"type": "grid-in",
+"question": {
+"paragraph": "The table shows the distribution of color for the <b>4000</b> cars registered in Town X.",
+"question": "Based on the table, how many more white cars than black cars are registered in Town X?",
+"choices": null,
+"correct_answer": [
+"760"
+],
+"explanation": "White: 32% of 4000 = 1280; Black: 13% of 4000 = 520; difference = <math><mrow><mn>1280</mn><mo>−</mo><mn>520</mn><mo>=</mo><mn>760</mn></mrow></math>."
+},
+"image_url": exist
+}
+{
+"id": "0001M207",
+"subject": "SAT",
+"section": "Math",
+"category": "Geometry and Trigonometry",
+"skill": "Circles",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "The circle above has center <mi>O</mi>, and <math><mrow><mi>A</mi><mi>C</mi></mrow></math> is the diameter of the circle. If the radius of the circle is <math><mrow><mfrac><mn>4</mn><mn>3</mn></mfrac></mrow></math> and the length of arc <math><mrow><widearc><mi>B</mi><mi>C</mi></widearc></mrow></math> is <math><mrow><mfrac><mn>2</mn><mi>π</mi></mfrac><mn>5</mn></mrow></math>, what is the value of <mi>x</mi>?",
+"question": "The circle above has center <mi>O</mi>, and <math><mrow><mi>A</mi><mi>C</mi></mrow></math> is the diameter of the circle. If the radius of the circle is <math><mrow><mfrac><mn>4</mn><mn>3</mn></mfrac></mrow></math> and the length of arc <math><mrow><widearc><mi>B</mi><mi>C</mi></widearc></mrow></math> is <math><mrow><mfrac><mn>2</mn><mi>π</mi></mfrac><mn>5</mn></mrow></math>, what is the value of <mi>x</mi>?",
+"choices": [
+"24",
+"36",
+"42",
+"54"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "Central angle for arc <math><mrow><widearc><mi>B</mi><mi>C</mi></widearc></mrow></math> is <math><mrow>θ<mo>=</mo><mfrac><mi>arc</mi><mi>r</mi></mfrac><mo>=</mo><mfrac><mrow><mfrac><mn>2</mn><mi>π</mi></mfrac></mrow><mrow><mfrac><mn>4</mn><mn>3</mn></mfrac></mrow></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>10</mn></mfrac><mi>π</mi></mrow></math> radians <math><mo>→</mo></math> <math><mrow><mfrac><mn>3</mn><mn>10</mn></mfrac><mi>π</mi><mo>×</mo><mfrac><mn>180</mn><mi>π</mi></mfrac><mo>=</mo><mn>54</mn></mrow></math> degrees."
+},
+"image_url": exist
+}
+{
+"id": "0001M208",
+"subject": "SAT",
+"section": "Math",
+"category": "Algebra",
+"skill": "Linear equations in two variables",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Line segment <mi>GH</mi> and point <mi>R</mi> are shown in the <mi>xy</mi>-plane. If line <mi>l</mi> (not shown) contains point <mi>R</mi> and is perpendicular to line segment <mi>GH</mi>, which of the following is an equation of line <mi>l</mi>?",
+"question": "Line segment <mi>GH</mi> and point <mi>R</mi> are shown in the <mi>xy</mi>-plane. If line <mi>l</mi> (not shown) contains point <mi>R</mi> and is perpendicular to line segment <mi>GH</mi>, which of the following is an equation of line <mi>l</mi>?",
+"choices": [
+"<math><mrow><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi><mo>=</mo><mn>6</mn></mrow></math>",
+"<math><mrow><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn><mi>y</mi><mo>=</mo><mn>8</mn></mrow></math>",
+"<math><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn><mi>y</mi><mo>=</mo><mn>8</mn></mrow></math>",
+"<math><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi><mo>=</mo><mn>6</mn></mrow></math>"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "Segment <math><mi>GH</mi></math> runs from <math><mrow>(<mn>0</mn>,<mn>3</mn>)</mrow></math> to <math><mrow>(<mn>4</mn>,<mn>0</mn>)</mrow></math>, slope <math><mo>−</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></math>. A perpendicular line has slope <math><mfrac><mn>4</mn><mn>3</mn></mfrac></math> and through <math><mrow><mi>R</mi><mo>=</mo>(<mn>0</mn>,<mn>2</mn>)</mrow></math> gives <math><mrow><mi>y</mi><mo>=</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>x</mi><mo>+</mo><mn>2</mn></mrow></math>, or <math><mrow><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi><mo>=</mo><mn>6</mn></mrow></math>."
+},
+"image_url": exist
+}
+{
+"id": "0001M209",
+"subject": "SAT",
+"section": "Math",
+"category": "Algebra",
+"skill": "Linear equations in one variable",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "<math><mrow><mn>5</mn><mo>(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow></math>\nWhat value of <math><mi>x</mi></math> satisfies the equation above?",
+"choices": [
+"-4",
+"1",
+"5",
+"15"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "Solving gives <math><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo>=</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow></math> ⇒ <math><mrow><mo>−</mo><mn>20</mn><mo>=</mo><mn>5</mn><mi>x</mi></mrow></math> ⇒ <math><mrow><mi>x</mi><mo>=</mo><mo>−</mo><mn>4</mn></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M210",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Ratios, rates, proportional relationships, and units",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "A student walks <mi>x</mi> kilometers (km) along a straight path from point <mi>P</mi> to point <mi>Q</mi>. Then the student walks <mi>y</mi> km along a straight path from point <mi>Q</mi> to point <mi>R</mi>. (Each grid square represents 1 km.)",
+"question": "What is the total distance, <math><mrow><mi>x</mi><mo>+</mo><mi>y</mi></mrow></math>, in km, that the student walks?",
+"choices": [
+"2.0",
+"3.5",
+"5.5",
+"8.0"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "From the grid, <math><mrow><mi>PQ</mi></mrow></math> spans 4 km horizontally and <math><mrow><mi>QR</mi></mrow></math> spans 4 km vertically, so <math><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>8.0</mn></mrow></math> km."
+},
+"image_url": exist
+}
+{
+"id": "0001M211",
+"subject": "SAT",
+"section": "Math",
+"category": "Advanced Math",
+"skill": "Equivalent expressions",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "If <math><mrow><mi>y</mi><mo>=</mo><mi>x</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></math> and <math><mrow><mi>z</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>3</mn></mrow></math>, which of the following is equivalent to <math><mrow><mi>y</mi><mo>+</mo><mi>y</mi><mi>z</mi></mrow></math>?",
+"choices": [
+"2x^2 − x − 1",
+"2x^2 − x − 2",
+"2x^2 − x − 1/2",
+"2x^2 − 2x − 3/2"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "<math><mrow><mi>y</mi><mo>+</mo><mi>y</mi><mi>z</mi><mo>=</mo><mi>y</mi><mo>(</mo><mn>1</mn><mo>+</mo><mi>z</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>)</mo><mo>(</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo>−</mo><mn>1</mn></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M212",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Ratios, rates, proportional relationships, and units",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "An electric company charges Jerome $0.05 per kilowatt-hour (kWh) of energy he uses in his house. If Jerome was charged $36 by the electric company, how many kilowatt-hours of energy did Jerome use?",
+"question": "An electric company charges Jerome $0.05 per kilowatt-hour (kWh) of energy he uses in his house. If Jerome was charged $36 by the electric company, how many kilowatt-hours of energy did Jerome use?",
+"choices": [
+"0.0014",
+"1.8",
+"180",
+"720"
+],
+"correct_answer": [
+"D"
+],
+"explanation": "Kilowatt-hours used <math><mo>=</mo></math> <math><mrow><mfrac><mn>36</mn><mn>0.05</mn></mfrac><mo>=</mo><mn>720</mn></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M213",
+"subject": "SAT",
+"section": "Math",
+"category": "Advanced Math",
+"skill": "Equivalent expressions",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "Which of the following equivalent forms of the function <math><mrow><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>24</mn></mrow></math> is the most suitable to indicate the x-coordinates of x-intercepts of the graph of <math><mrow><mi>y</mi><mo>=</mo><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> in the xy -plane?",
+"choices": [
+"<math><mrow><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>4</mn><mo>(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo>)</mo></mrow></math>",
+"<math><mrow><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>4</mn><mo>(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow></math>",
+"<math><mrow><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>2</mn><mo>(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo></mrow></math>",
+"<math><mrow><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mo>(</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>4</mn><mo>)</mo><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>)</mo></mrow></math>"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "To read x-intercepts directly, a fully factored form is best. <math><mrow><mn>4</mn><mo>(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo></mrow></math> shows zeros at <math><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow></math> and <math><mrow><mi>x</mi><mo>=</mo><mo>−</mo><mn>3</mn></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M214",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Evaluating statistical claims: Observational studies and experiments",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "A scientist conducted an experiment and selected a random sample of runners from a list of all high school track participants from a certain city. The scientist randomly assigned each runner to one of two treatment groups, and the results of the experiment were found to be statistically significant.",
+"question": "To which of the following populations can the results of the experiment be safely generalized?",
+"choices": [
+"All high school athletes",
+"All high school track participants from the city",
+"All high school track participants from the country",
+"All runners"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "Because the random sample was drawn from all high school track participants from the city, conclusions generalize to that population."
+},
+"image_url": null
+}
+{
+"id": "0001M215",
+"subject": "SAT",
+"section": "Math",
+"category": "Algebra",
+"skill": "Linear functions",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Raymond’s weekly income consists of a base salary for a 40-hour workweek plus overtime pay. The overtime pay is paid at an hourly rate for the time that Raymond works in addition to his 40-hour workweek. Raymond’s weekly income, in dollars, can be represented by the expression 800 + 30x, where x is the total number of hours Raymond works over 40 hours.",
+"question": "Which of the following is the best interpretation of the number 800 in this context?",
+"choices": [
+"Raymond’s base weekly salary, in dollars",
+"Raymond’s total overtime pay for the workweek, in dollars",
+"The total number of hours in a year that Raymond works in addition to his normal 40-hour workweeks",
+"Raymond’s hourly wage, in dollars per hour, for time worked in addition to his normal 40-hour workweek"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "In the linear expression 800 + 30x for weekly income, the constant term 800 represents the base pay for a 40-hour week; 30x is the overtime pay."
+},
+"image_url": null
+}
+{
+"id": "0001M216",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Inference from sample statistics and margin of error",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "A city with 120,000 residents is voting on a proposal that would eliminate overnight parking of vehicles on the city’s streets. An independent company randomly surveys 1,200 residents to see whether or not residents would support this proposal. The outcome of the survey shows that 60% of the residents surveyed approve of the proposal with a margin of error of 2%.",
+"question": "Which of the following statements is a plausible conclusion from the outcome of the survey?",
+"choices": [
+"Exactly 60% of city residents approve eliminating overnight parking.",
+"There are 72,000 city residents who approve eliminating overnight parking.",
+"About 2% of the city residents do not approve eliminating overnight parking.",
+"Between 58% and 62% of the city residents approve eliminating overnight parking."
+],
+"correct_answer": [
+"D"
+],
+"explanation": "A margin of error of 2% around the sample proportion 60% implies the population approval is plausibly between 58% and 62%."
+},
+"image_url": null
+}
+{
+"id": "0001M217",
+"subject": "SAT",
+"section": "Math",
+"category": "Algebra",
+"skill": "Linear equations in one variable",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "For gym class, Shayla completed a 4-mile walking and running exercise. She ran for 7t miles and she walked for 3\(\left(\tfrac{13}{15}-t\right)\) miles, where t is the total amount of time, in hours, Shayla spent running. The equation \(7t+3\left(\tfrac{13}{15}-t\right)\) models this situation.",
+"question": "What is the value of t in the equation that models this situation?",
+"choices": [
+"<math><mfrac><mn>7</mn><mn>50</mn></mfrac></math>",
+"<math><mfrac><mn>7</mn><mn>20</mn></mfrac></math>",
+"<math><mfrac><mn>60</mn><mn>13</mn></mfrac></math>",
+"<math><mfrac><mn>13</mn><mn>15</mn></mfrac></math>"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "Total distance is 4 miles: <math><mrow><mn>7</mn><mi>t</mi><mo>+</mo><mn>3</mn><mo>(</mo><mfrac><mn>13</mn><mn>15</mn></mfrac><mo>−</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>4</mn></mrow></math>. Simplifying gives <math><mrow><mn>4</mn><mi>t</mi><mo>=</mo><mfrac><mn>21</mn><mn>15</mn></mfrac></mrow></math>, so <math><mrow><mi>t</mi><mo>=</mo><mfrac><mn>7</mn><mn>20</mn></mfrac></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M218",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Two-variable data: Models and scatterplots",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "A teacher uses a classroom projector to display an image on a flat surface. The graph shows the relationship between the area \(A(d)\), in square feet, of the image and the distance \(d\), in feet, of the projector from the surface.",
+"question": "Which of the following best represents this relationship?",
+"choices": [
+"<math><mrow><mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo><mo>=</mo><mfrac><mn>18</mn><mn>5</mn></mfrac><msup><mi>d</mi><mn>2</mn></msup></mrow></math>",
+"<math><mrow><mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo><mo>=</mo><mo>(</mo><mfrac><mn>18</mn><mn>5</mn></mfrac><mi>d</mi><mo>)</mo><msup><mo></mo><mn>2</mn></msup></mrow></math>",
+"<math><mrow><mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo><mo>=</mo><mfrac><mn>5</mn><mn>18</mn></mfrac><msup><mi>d</mi><mn>2</mn></msup></mrow></math>",
+"<math><mrow><mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo><mo>=</mo><mo>(</mo><mfrac><mn>5</mn><mn>18</mn></mfrac><mi>d</mi><mo>)</mo><msup><mo></mo><mn>2</mn></msup></mrow></math>"
+],
+"correct_answer": [
+"C"
+],
+"explanation": "The graph indicates area is proportional to the square of distance, \(A(d)=kd^2\). The scale of the graph shows \(k\) is less than 1, and among the options only \(\tfrac{5}{18}d^2\) gives a reasonable fit to the plotted values."
+},
+"image_url": exist
+}
+{
+"id": "0001M219",
+"subject": "SAT",
+"section": "Math",
+"category": "Advanced Math",
+"skill": "Nonlinear equations in one variable and systems of equations in two variables",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "<math><mrow><msqrt><mrow><mi>x</mi><mo>−</mo><mn>3</mn></mrow></msqrt><mo>=</mo><mn>3</mn><mo>−</mo><msqrt><mi>x</mi></msqrt></mrow></math>\nIf <mi>x</mi> is the solution to the equation above, what is the value of <math><msqrt><mrow><mi>x</mi><mo>−</mo><mn>3</mn></mrow></msqrt></math>?",
+"choices": [
+"1",
+"<math><msqrt><mfrac><mn>3</mn><mn>2</mn></mfrac></msqrt>",
+"<math><msqrt><mn>3</mn></msqrt>",
+"3"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "Solve: square both sides to get <math><mrow><mi>x</mi><mo>−</mo><mn>3</mn><mo>=</mo><mn>9</mn><mo>−</mo><mn>6</mn><msqrt><mi>x</mi></msqrt><mo>+</mo><mi>x</mi></mrow></math> ⇒ <math><mrow><msqrt><mi>x</mi></msqrt><mo>=</mo><mn>2</mn></mrow></math> ⇒ <math><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow></math>. Then <math><mrow><msqrt><mrow><mi>x</mi><mo>−</mo><mn>3</mn></mrow></msqrt><mo>=</mo><msqrt><mn>1</mn></msqrt><mo>=</mo><mn>1</mn></mrow></math>."
+},
+"image_url": null
+}
+{
+"id": "0001M220",
+"subject": "SAT",
+"section": "Math",
+"category": "Problem-Solving and Data Analysis",
+"skill": "Probability and conditional probability",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": "Sierra recorded the gender and eye color of all the students in her biology class. The results are shown in the table below.\n\nFemale | Male | Total\nBlue eyes: 2 | 4 | 6\nBrown eyes: 6 | 6 | 14\nGreen eyes: 3 | 5 | 8\nTotal: 11 | 15 | 26",
+"question": "If a male student is selected at random from Sierra’s biology class, what is the probability that he will have brown eyes?",
+"choices": [
+"<math><mfrac><mn>2</mn><mn>3</mn></mfrac>",
+"<math><mfrac><mn>2</mn><mn>5</mn></mfrac>",
+"<math><mfrac><mn>3</mn><mn>7</mn></mfrac>",
+"<math><mfrac><mn>3</mn><mn>13</mn></mfrac>"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "Among males, 6 of 15 have brown eyes, so the probability is <math><mrow><mfrac><mn>6</mn><mn>15</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math>."
+},
+"image_url": exist
+}
+{
+"id": "0001M221",
+"subject": "SAT",
+"section": "Math",
+"category": "Geometry and Trigonometry",
+"skill": "Lines, angles, and triangles",
+"difficulty": "Medium",
+"type": "multiple-choice",
+"question": {
+"paragraph": "In the figure above, <math><mrow>△<mi>A</mi><mi>C</mi><mi>D</mi></mrow></math> is a right triangle and <math><mrow><mi>B</mi><mi>E</mi></mrow></math> is parallel to <math><mrow><mi>C</mi><mi>D</mi></mrow></math>.",
+"question": "What is the perimeter of <math><mrow>△<mi>A</mi><mi>C</mi><mi>D</mi></mrow></math> to the nearest tenth of a unit?",
+"choices": [
+"29.7",
+"36.0",
+"41.5",
+"50.9"
+],
+"correct_answer": [
+"B"
+],
+"explanation": "Triangles <math><mrow>△<mi>A</mi><mi>B</mi><mi>E</mi></mrow></math> and <math><mrow>△<mi>A</mi><mi>C</mi><mi>D</mi></mrow></math> are similar (right angle and a shared angle). With <math><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mn>5</mn></mrow></math> and <math><mrow><mi>A</mi><mi>E</mi><mo>=</mo><mn>3</mn></mrow></math>, the small triangle is a <math><mrow><mn>3</mn><mo>-</mo><mn>4</mn><mo>-</mo><mn>5</mn></mrow></math> triangle, so <math><mrow><mi>B</mi><mi>E</mi><mo>=</mo><mn>4</mn></mrow></math>. Since <math><mrow><mi>B</mi><mi>E</mi></mrow></math> is parallel to <math><mrow><mi>C</mi><mi>D</mi></mrow></math>, the scale factor to the large triangle is a whole-number multiple that makes <math><mrow><mi>C</mi><mi>D</mi></mrow></math> a multiple of 4; taking <math><mrow><mi>C</mi><mi>D</mi><mo>=</mo><mn>12</mn></mrow></math> gives similar sides <math><mrow><mi>A</mi><mi>C</mi><mo>=</mo><mn>9</mn></mrow></math>, <math><mrow><mi>A</mi><mi>D</mi><mo>=</mo><mn>15</mn></mrow></math>, so the perimeter is <math><mrow><mn>9</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>36.0</mn></mrow></math>."
+},
+"image_url": exist
+}
+{
+"id": "0001M222",
+"subject": "SAT",
+"section": "Math",
+"category": "Advanced Math",
+"skill": "Nonlinear equations in one variable and systems of equations in two variables",
+"difficulty": "Easy",
+"type": "multiple-choice",
+"question": {
+"paragraph": null,
+"question": "<math><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow></math>\nWhich of the following values is a solution to the equation above?",
+"choices": [
+"<math><mrow><mfrac><mrow><mo>−</mo><mn>3</mn><mo>+</mo><msqrt><mn>5</mn></msqrt></mrow><mn>4</mn></mfrac></mrow></math>",
+"<math><mrow><mfrac><mrow><mo>−</mo><mn>3</mn><mo>+</mo><msqrt><mn>15</mn></msqrt></mrow><mn>4</mn></mfrac></mrow></math>",
+"<math><mrow><mfrac><mrow><mn>3</mn><mo>+</mo><msqrt><mn>5</mn></msqrt></mrow><mn>4</mn></mfrac></mrow></math>",
+"<math><mrow><mfrac><mrow><mn>3</mn><mo>+</mo><msqrt><mn>13</mn></msqrt></mrow><mn>4</mn></mfrac></mrow></math>"
+],
+"correct_answer": [
+"A"
+],
+"explanation": "Quadratic formula: <math><mrow><mi>x</mi><mo>=</mo><mfrac><mrow><mo>−</mo><mn>6</mn><mo>±</mo><msqrt><mrow><mn>36</mn><mo>−</mo><mn>16</mn></mrow></msqrt></mrow><mn>8</mn></mfrac><mo>=</mo><mfrac><mrow><mo>−</mo><mn>6</mn><mo>±</mo><mn>2</mn><msqrt><mn>5</mn></msqrt></mrow><mn>8</mn></mfrac><mo>=</mo><mfrac><mrow><mo>−</mo><mn>3</mn><mo>±</mo><msqrt><mn>5</mn></msqrt></mrow><mn>4</mn></mfrac></mrow></math>."
+},
+"image_url": null
+}
